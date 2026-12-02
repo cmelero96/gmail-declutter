@@ -1,22 +1,4 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
-  <defs>
-    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="9"/>
-    </filter>
-    <clipPath id="tile"><rect x="2" y="2" width="124" height="124" rx="26"/></clipPath>
-  </defs>
-
-  <!-- Light tile with a soft colored glow behind the envelope -->
-  <g clip-path="url(#tile)">
-    <rect width="128" height="128" fill="#f7f3ee"/>
-    <g filter="url(#glow)" opacity="0.55">
-      <circle cx="30" cy="34" r="24" fill="#ea4335"/>
-      <circle cx="98" cy="32" r="22" fill="#fbbc04"/>
-      <circle cx="26" cy="92" r="22" fill="#4285f4"/>
-      <circle cx="102" cy="94" r="22" fill="#34a853"/>
-    </g>
-  </g>
-
   <!-- Envelope "M" -->
   <path d="M14 46v46a6 6 0 0 0 6 6h16V46Z" fill="#4285f4"/>
   <path d="M92 46v52h16a6 6 0 0 0 6-6V46Z" fill="#34a853"/>

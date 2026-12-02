@@ -43,8 +43,10 @@ html.gd-on.gd-unreadCounts .aim .bsU {
   display: none !important;
 }
 
-/* Gemini button in the header. */
-html.gd-on.gd-gemini button[aria-label*="Gemini"] {
+/* Gemini button in the header. In some Gmail versions the visible star is a
+   separate unlabeled box (.r4vW1e) next to a hidden "Try Gemini" button. */
+html.gd-on.gd-gemini button[aria-label*="Gemini"],
+html.gd-on.gd-gemini header .r4vW1e {
   display: none !important;
 }
 

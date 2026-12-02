@@ -54,6 +54,8 @@ Make the Gmail interface less cluttered: hide distracting elements that the user
 
 **Data usage:** none of the categories. The extension does not collect or transmit user data. (Settings stay in the user's own Chrome sync storage.)
 
+**Images:** store icon `src/icons/icon128.png`; screenshots `store/screenshot-1-focus.png` … `store/screenshot-5-settings.png` (1280×800, anonymized with lorem ipsum); small promo tile `store/promo-small-440x280.png`.
+
 **Homepage / support:** https://github.com/cmelero96/gmail-declutter
 
 ## What's new in 2.0 (for the update notes)
