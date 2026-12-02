@@ -1,0 +1,116 @@
+{
+  "extName": {
+    "message": "Gmail declutter"
+  },
+  "extDescription": {
+    "message": "يُخفي الفوضى في Gmail: المعاينات والشارات والعدادات وغيرها. أضف عمليات بحث خاصة بك بنقرة واحدة."
+  },
+  "commandToggle": {
+    "message": "تشغيل العرض المرتب أو إيقافه"
+  },
+  "popupEnabled": {
+    "message": "ترتيب Gmail"
+  },
+  "popupFocus": {
+    "message": "وضع التركيز"
+  },
+  "popupFocusHint": {
+    "message": "يُخفي كل ما بالأسفل دفعة واحدة"
+  },
+  "popupPreviews": {
+    "message": "معاينات الرسائل"
+  },
+  "previewsHide": {
+    "message": "إخفاء"
+  },
+  "previewsHover": {
+    "message": "عند التمرير"
+  },
+  "previewsShow": {
+    "message": "إظهار"
+  },
+  "popupHide": {
+    "message": "إخفاء"
+  },
+  "optImportant": {
+    "message": "علامات «مهم»"
+  },
+  "optCategoryBadges": {
+    "message": "شارات «جديد» في علامات التبويب"
+  },
+  "optLabelChips": {
+    "message": "التصنيفات في القائمة"
+  },
+  "optAttachments": {
+    "message": "المرفقات ورموز المشبك"
+  },
+  "optUnreadBold": {
+    "message": "الخط العريض للرسائل غير المقروءة"
+  },
+  "optUnreadCounts": {
+    "message": "عدادات غير المقروءة (القائمة والعنوان)"
+  },
+  "optGemini": {
+    "message": "زر Gemini"
+  },
+  "optSidePanel": {
+    "message": "اللوحة الجانبية اليمنى"
+  },
+  "popupSeparate": {
+    "message": "إعدادات منفصلة لـ $ACCOUNT$",
+    "placeholders": {
+      "account": {
+        "content": "$1",
+        "example": "name@example.com"
+      }
+    }
+  },
+  "popupEditSearches": {
+    "message": "تعديل عمليات البحث السريعة"
+  },
+  "popupShortcut": {
+    "message": "الاختصار: {key}"
+  },
+  "searchMainUnread": {
+    "message": "غير المقروءة (الأساسية)"
+  },
+  "optionsTitle": {
+    "message": "عمليات البحث السريعة"
+  },
+  "optionsIntro": {
+    "message": "عمليات البحث السريعة أزرار بجانب شريط البحث في Gmail. ينفّذ كل منها بحثًا بنقرة واحدة."
+  },
+  "optionsAccount": {
+    "message": "الإعدادات لـ:"
+  },
+  "optionsAllAccounts": {
+    "message": "كل الحسابات"
+  },
+  "optionsAdd": {
+    "message": "إضافة بحث سريع"
+  },
+  "optionsReset": {
+    "message": "استعادة الافتراضي"
+  },
+  "optionsSaved": {
+    "message": "تم الحفظ"
+  },
+  "optionsExamples": {
+    "message": "أمثلة على البحث"
+  },
+  "optionsName": {
+    "message": "الاسم"
+  },
+  "optionsQuery": {
+    "message": "بحث Gmail"
+  },
+  "optionsUp": {
+    "message": "نقل لأعلى"
+  },
+  "optionsDown": {
+    "message": "نقل لأسفل"
+  },
+  "optionsRemove": {
+    "message": "إزالة"
+  }
+}

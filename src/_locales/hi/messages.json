@@ -1,0 +1,116 @@
+{
+  "extName": {
+    "message": "Gmail declutter"
+  },
+  "extDescription": {
+    "message": "Gmail की अव्यवस्था छिपाता है: प्रीव्यू, बैज, काउंटर और बहुत कुछ। अपनी एक-क्लिक खोजें जोड़ें।"
+  },
+  "commandToggle": {
+    "message": "साफ़ व्यू चालू या बंद करें"
+  },
+  "popupEnabled": {
+    "message": "Gmail साफ़ करें"
+  },
+  "popupFocus": {
+    "message": "फ़ोकस मोड"
+  },
+  "popupFocusHint": {
+    "message": "नीचे की सभी चीज़ें एक साथ छिपाता है"
+  },
+  "popupPreviews": {
+    "message": "मैसेज प्रीव्यू"
+  },
+  "previewsHide": {
+    "message": "छिपाएं"
+  },
+  "previewsHover": {
+    "message": "होवर करने पर"
+  },
+  "previewsShow": {
+    "message": "दिखाएं"
+  },
+  "popupHide": {
+    "message": "छिपाएं"
+  },
+  "optImportant": {
+    "message": "“ज़रूरी” मार्कर"
+  },
+  "optCategoryBadges": {
+    "message": "टैब पर “नए” बैज"
+  },
+  "optLabelChips": {
+    "message": "सूची में लेबल"
+  },
+  "optAttachments": {
+    "message": "अटैचमेंट और पेपरक्लिप"
+  },
+  "optUnreadBold": {
+    "message": "अपठित मेल का बोल्ड टेक्स्ट"
+  },
+  "optUnreadCounts": {
+    "message": "अपठित काउंटर (मेन्यू और टाइटल)"
+  },
+  "optGemini": {
+    "message": "Gemini बटन"
+  },
+  "optSidePanel": {
+    "message": "दायां साइड पैनल"
+  },
+  "popupSeparate": {
+    "message": "$ACCOUNT$ के लिए अलग सेटिंग",
+    "placeholders": {
+      "account": {
+        "content": "$1",
+        "example": "name@example.com"
+      }
+    }
+  },
+  "popupEditSearches": {
+    "message": "क्विक सर्च में बदलाव करें"
+  },
+  "popupShortcut": {
+    "message": "शॉर्टकट: {key}"
+  },
+  "searchMainUnread": {
+    "message": "अपठित (मुख्य)"
+  },
+  "optionsTitle": {
+    "message": "क्विक सर्च"
+  },
+  "optionsIntro": {
+    "message": "क्विक सर्च, Gmail सर्च बार के पास बटन होते हैं। हर एक, एक क्लिक में सर्च करता है।"
+  },
+  "optionsAccount": {
+    "message": "सेटिंग इसके लिए:"
+  },
+  "optionsAllAccounts": {
+    "message": "सभी खाते"
+  },
+  "optionsAdd": {
+    "message": "क्विक सर्च जोड़ें"
+  },
+  "optionsReset": {
+    "message": "डिफ़ॉल्ट वापस लाएं"
+  },
+  "optionsSaved": {
+    "message": "सेव हो गया"
+  },
+  "optionsExamples": {
+    "message": "सर्च के उदाहरण"
+  },
+  "optionsName": {
+    "message": "नाम"
+  },
+  "optionsQuery": {
+    "message": "Gmail सर्च"
+  },
+  "optionsUp": {
+    "message": "ऊपर ले जाएं"
+  },
+  "optionsDown": {
+    "message": "नीचे ले जाएं"
+  },
+  "optionsRemove": {
+    "message": "हटाएं"
+  }
+}

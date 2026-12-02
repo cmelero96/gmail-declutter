@@ -1,0 +1,116 @@
+{
+  "extName": {
+    "message": "Gmail declutter"
+  },
+  "extDescription": {
+    "message": "Gmail의 불필요한 요소를 숨깁니다: 미리보기, 배지, 카운터 등. 원클릭 검색을 직접 추가하세요."
+  },
+  "commandToggle": {
+    "message": "정돈된 보기 켜기/끄기"
+  },
+  "popupEnabled": {
+    "message": "Gmail 정리"
+  },
+  "popupFocus": {
+    "message": "집중 모드"
+  },
+  "popupFocusHint": {
+    "message": "아래 항목을 한 번에 모두 숨김"
+  },
+  "popupPreviews": {
+    "message": "메일 미리보기"
+  },
+  "previewsHide": {
+    "message": "숨기기"
+  },
+  "previewsHover": {
+    "message": "마우스를 올리면"
+  },
+  "previewsShow": {
+    "message": "표시"
+  },
+  "popupHide": {
+    "message": "숨기기"
+  },
+  "optImportant": {
+    "message": "‘중요’ 표시"
+  },
+  "optCategoryBadges": {
+    "message": "탭의 ‘새 메일’ 배지"
+  },
+  "optLabelChips": {
+    "message": "목록의 라벨"
+  },
+  "optAttachments": {
+    "message": "첨부파일 및 클립 아이콘"
+  },
+  "optUnreadBold": {
+    "message": "읽지 않은 메일의 굵은 글꼴"
+  },
+  "optUnreadCounts": {
+    "message": "읽지 않은 메일 카운터(메뉴 및 제목)"
+  },
+  "optGemini": {
+    "message": "Gemini 버튼"
+  },
+  "optSidePanel": {
+    "message": "오른쪽 측면 패널"
+  },
+  "popupSeparate": {
+    "message": "$ACCOUNT$ 전용 설정",
+    "placeholders": {
+      "account": {
+        "content": "$1",
+        "example": "name@example.com"
+      }
+    }
+  },
+  "popupEditSearches": {
+    "message": "빠른 검색 수정"
+  },
+  "popupShortcut": {
+    "message": "단축키: {key}"
+  },
+  "searchMainUnread": {
+    "message": "기본 읽지 않음"
+  },
+  "optionsTitle": {
+    "message": "빠른 검색"
+  },
+  "optionsIntro": {
+    "message": "빠른 검색은 Gmail 검색창 옆의 버튼입니다. 각각 한 번의 클릭으로 검색합니다."
+  },
+  "optionsAccount": {
+    "message": "설정 대상:"
+  },
+  "optionsAllAccounts": {
+    "message": "모든 계정"
+  },
+  "optionsAdd": {
+    "message": "빠른 검색 추가"
+  },
+  "optionsReset": {
+    "message": "기본값 복원"
+  },
+  "optionsSaved": {
+    "message": "저장됨"
+  },
+  "optionsExamples": {
+    "message": "검색 예시"
+  },
+  "optionsName": {
+    "message": "이름"
+  },
+  "optionsQuery": {
+    "message": "Gmail 검색"
+  },
+  "optionsUp": {
+    "message": "위로 이동"
+  },
+  "optionsDown": {
+    "message": "아래로 이동"
+  },
+  "optionsRemove": {
+    "message": "삭제"
+  }
+}

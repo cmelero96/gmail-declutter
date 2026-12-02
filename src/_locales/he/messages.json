@@ -1,0 +1,116 @@
+{
+  "extName": {
+    "message": "Gmail declutter"
+  },
+  "extDescription": {
+    "message": "מסתיר עומס ב-Gmail: תצוגות מקדימות, תגים, מונים ועוד. הוסיפו חיפושים משלכם בלחיצה אחת."
+  },
+  "commandToggle": {
+    "message": "הפעלה או כיבוי של התצוגה המסודרת"
+  },
+  "popupEnabled": {
+    "message": "סידור Gmail"
+  },
+  "popupFocus": {
+    "message": "מצב מיקוד"
+  },
+  "popupFocusHint": {
+    "message": "מסתיר את כל מה שלמטה בבת אחת"
+  },
+  "popupPreviews": {
+    "message": "תצוגות מקדימות של הודעות"
+  },
+  "previewsHide": {
+    "message": "הסתרה"
+  },
+  "previewsHover": {
+    "message": "בריחוף"
+  },
+  "previewsShow": {
+    "message": "הצגה"
+  },
+  "popupHide": {
+    "message": "הסתרה"
+  },
+  "optImportant": {
+    "message": "סימוני „חשוב”"
+  },
+  "optCategoryBadges": {
+    "message": "תגי „חדשות” בכרטיסיות"
+  },
+  "optLabelChips": {
+    "message": "תוויות ברשימה"
+  },
+  "optAttachments": {
+    "message": "קבצים מצורפים ומהדקים"
+  },
+  "optUnreadBold": {
+    "message": "גופן מודגש של לא נקראו"
+  },
+  "optUnreadCounts": {
+    "message": "מוני לא נקראו (תפריט וכותרת)"
+  },
+  "optGemini": {
+    "message": "לחצן Gemini"
+  },
+  "optSidePanel": {
+    "message": "חלונית צד ימנית"
+  },
+  "popupSeparate": {
+    "message": "הגדרות נפרדות עבור $ACCOUNT$",
+    "placeholders": {
+      "account": {
+        "content": "$1",
+        "example": "name@example.com"
+      }
+    }
+  },
+  "popupEditSearches": {
+    "message": "עריכת חיפושים מהירים"
+  },
+  "popupShortcut": {
+    "message": "קיצור דרך: {key}"
+  },
+  "searchMainUnread": {
+    "message": "לא נקראו (ראשי)"
+  },
+  "optionsTitle": {
+    "message": "חיפושים מהירים"
+  },
+  "optionsIntro": {
+    "message": "חיפושים מהירים הם לחצנים לצד סרגל החיפוש של Gmail. כל אחד מריץ חיפוש בלחיצה אחת."
+  },
+  "optionsAccount": {
+    "message": "הגדרות עבור:"
+  },
+  "optionsAllAccounts": {
+    "message": "כל החשבונות"
+  },
+  "optionsAdd": {
+    "message": "הוספת חיפוש מהיר"
+  },
+  "optionsReset": {
+    "message": "שחזור ברירת המחדל"
+  },
+  "optionsSaved": {
+    "message": "נשמר"
+  },
+  "optionsExamples": {
+    "message": "דוגמאות לחיפוש"
+  },
+  "optionsName": {
+    "message": "שם"
+  },
+  "optionsQuery": {
+    "message": "חיפוש ב-Gmail"
+  },
+  "optionsUp": {
+    "message": "העברה למעלה"
+  },
+  "optionsDown": {
+    "message": "העברה למטה"
+  },
+  "optionsRemove": {
+    "message": "הסרה"
+  }
+}

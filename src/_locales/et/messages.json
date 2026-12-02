@@ -1,0 +1,116 @@
+{
+  "extName": {
+    "message": "Gmail declutter"
+  },
+  "extDescription": {
+    "message": "Peidab Gmaili liigse: eelvaated, märgid, loendurid ja muu. Lisa oma ühe klõpsuga otsingud."
+  },
+  "commandToggle": {
+    "message": "Puhasta vaade sisse või välja"
+  },
+  "popupEnabled": {
+    "message": "Korrasta Gmail"
+  },
+  "popupFocus": {
+    "message": "Keskendumisrežiim"
+  },
+  "popupFocusHint": {
+    "message": "Peidab kõik allpool korraga"
+  },
+  "popupPreviews": {
+    "message": "Sõnumite eelvaated"
+  },
+  "previewsHide": {
+    "message": "Peida"
+  },
+  "previewsHover": {
+    "message": "Hõljutamisel"
+  },
+  "previewsShow": {
+    "message": "Näita"
+  },
+  "popupHide": {
+    "message": "Peida"
+  },
+  "optImportant": {
+    "message": "„Oluline” märgised"
+  },
+  "optCategoryBadges": {
+    "message": "„Uued” märgid vahekaartidel"
+  },
+  "optLabelChips": {
+    "message": "Sildid loendis"
+  },
+  "optAttachments": {
+    "message": "Manused ja kirjaklambrid"
+  },
+  "optUnreadBold": {
+    "message": "Lugemata kirjade paks kiri"
+  },
+  "optUnreadCounts": {
+    "message": "Lugemata loendurid (menüü ja pealkiri)"
+  },
+  "optGemini": {
+    "message": "Gemini nupp"
+  },
+  "optSidePanel": {
+    "message": "Parem külgpaan"
+  },
+  "popupSeparate": {
+    "message": "Eraldi seaded kontole $ACCOUNT$",
+    "placeholders": {
+      "account": {
+        "content": "$1",
+        "example": "name@example.com"
+      }
+    }
+  },
+  "popupEditSearches": {
+    "message": "Muuda kiirotsinguid"
+  },
+  "popupShortcut": {
+    "message": "Otsetee: {key}"
+  },
+  "searchMainUnread": {
+    "message": "Lugemata (esmased)"
+  },
+  "optionsTitle": {
+    "message": "Kiirotsingud"
+  },
+  "optionsIntro": {
+    "message": "Kiirotsingud on nupud Gmaili otsinguriba kõrval. Igaüks teeb otsingu ühe klõpsuga."
+  },
+  "optionsAccount": {
+    "message": "Seaded kontole:"
+  },
+  "optionsAllAccounts": {
+    "message": "Kõik kontod"
+  },
+  "optionsAdd": {
+    "message": "Lisa kiirotsing"
+  },
+  "optionsReset": {
+    "message": "Taasta vaikeväärtus"
+  },
+  "optionsSaved": {
+    "message": "Salvestatud"
+  },
+  "optionsExamples": {
+    "message": "Otsingunäited"
+  },
+  "optionsName": {
+    "message": "Nimi"
+  },
+  "optionsQuery": {
+    "message": "Gmaili otsing"
+  },
+  "optionsUp": {
+    "message": "Liiguta üles"
+  },
+  "optionsDown": {
+    "message": "Liiguta alla"
+  },
+  "optionsRemove": {
+    "message": "Eemalda"
+  }
+}

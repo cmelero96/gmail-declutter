@@ -1,0 +1,116 @@
+{
+  "extName": {
+    "message": "Gmail declutter"
+  },
+  "extDescription": {
+    "message": "Скрива сувишно у Gmail-у: прегледе, значке, бројаче и још много тога. Додајте своје претраге једним кликом."
+  },
+  "commandToggle": {
+    "message": "Укључи или искључи сређени приказ"
+  },
+  "popupEnabled": {
+    "message": "Среди Gmail"
+  },
+  "popupFocus": {
+    "message": "Режим фокуса"
+  },
+  "popupFocusHint": {
+    "message": "Скрива све испод одједном"
+  },
+  "popupPreviews": {
+    "message": "Прегледи порука"
+  },
+  "previewsHide": {
+    "message": "Сакриј"
+  },
+  "previewsHover": {
+    "message": "При прелазу мишем"
+  },
+  "previewsShow": {
+    "message": "Прикажи"
+  },
+  "popupHide": {
+    "message": "Сакриј"
+  },
+  "optImportant": {
+    "message": "Ознаке „Важно“"
+  },
+  "optCategoryBadges": {
+    "message": "Значке „нове“ на картицама"
+  },
+  "optLabelChips": {
+    "message": "Ознаке на листи"
+  },
+  "optAttachments": {
+    "message": "Прилози и спајалице"
+  },
+  "optUnreadBold": {
+    "message": "Подебљан текст непрочитаних"
+  },
+  "optUnreadCounts": {
+    "message": "Бројачи непрочитаних (мени и наслов)"
+  },
+  "optGemini": {
+    "message": "Дугме Gemini"
+  },
+  "optSidePanel": {
+    "message": "Десна бочна табла"
+  },
+  "popupSeparate": {
+    "message": "Посебна подешавања за $ACCOUNT$",
+    "placeholders": {
+      "account": {
+        "content": "$1",
+        "example": "name@example.com"
+      }
+    }
+  },
+  "popupEditSearches": {
+    "message": "Измени брзе претраге"
+  },
+  "popupShortcut": {
+    "message": "Пречица: {key}"
+  },
+  "searchMainUnread": {
+    "message": "Непрочитане (главне)"
+  },
+  "optionsTitle": {
+    "message": "Брзе претраге"
+  },
+  "optionsIntro": {
+    "message": "Брзе претраге су дугмад поред траке за претрагу у Gmail-у. Свака покреће претрагу једним кликом."
+  },
+  "optionsAccount": {
+    "message": "Подешавања за:"
+  },
+  "optionsAllAccounts": {
+    "message": "Сви налози"
+  },
+  "optionsAdd": {
+    "message": "Додај брзу претрагу"
+  },
+  "optionsReset": {
+    "message": "Врати подразумевану"
+  },
+  "optionsSaved": {
+    "message": "Сачувано"
+  },
+  "optionsExamples": {
+    "message": "Примери претраге"
+  },
+  "optionsName": {
+    "message": "Назив"
+  },
+  "optionsQuery": {
+    "message": "Претрага у Gmail-у"
+  },
+  "optionsUp": {
+    "message": "Помери нагоре"
+  },
+  "optionsDown": {
+    "message": "Помери надоле"
+  },
+  "optionsRemove": {
+    "message": "Уклони"
+  }
+}

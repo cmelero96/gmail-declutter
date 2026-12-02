@@ -1,0 +1,116 @@
+{
+  "extName": {
+    "message": "Gmail declutter"
+  },
+  "extDescription": {
+    "message": "Verberg overbodige dingen in Gmail: voorbeelden, badges, tellers en meer. Voeg je eigen zoekopdrachten met één klik toe."
+  },
+  "commandToggle": {
+    "message": "Opgeruimde weergave aan- of uitzetten"
+  },
+  "popupEnabled": {
+    "message": "Gmail opruimen"
+  },
+  "popupFocus": {
+    "message": "Focusmodus"
+  },
+  "popupFocusHint": {
+    "message": "Verbergt alles hieronder in één keer"
+  },
+  "popupPreviews": {
+    "message": "Berichtvoorbeelden"
+  },
+  "previewsHide": {
+    "message": "Verbergen"
+  },
+  "previewsHover": {
+    "message": "Bij aanwijzen"
+  },
+  "previewsShow": {
+    "message": "Tonen"
+  },
+  "popupHide": {
+    "message": "Verbergen"
+  },
+  "optImportant": {
+    "message": "Markeringen “belangrijk”"
+  },
+  "optCategoryBadges": {
+    "message": "Badges “nieuw” op de tabbladen"
+  },
+  "optLabelChips": {
+    "message": "Labels in de lijst"
+  },
+  "optAttachments": {
+    "message": "Bijlagen en paperclips"
+  },
+  "optUnreadBold": {
+    "message": "Vette tekst van ongelezen mail"
+  },
+  "optUnreadCounts": {
+    "message": "Tellers van ongelezen (menu en titel)"
+  },
+  "optGemini": {
+    "message": "Gemini-knop"
+  },
+  "optSidePanel": {
+    "message": "Zijpaneel rechts"
+  },
+  "popupSeparate": {
+    "message": "Eigen instellingen voor $ACCOUNT$",
+    "placeholders": {
+      "account": {
+        "content": "$1",
+        "example": "name@example.com"
+      }
+    }
+  },
+  "popupEditSearches": {
+    "message": "Snelle zoekopdrachten bewerken"
+  },
+  "popupShortcut": {
+    "message": "Sneltoets: {key}"
+  },
+  "searchMainUnread": {
+    "message": "Ongelezen (primair)"
+  },
+  "optionsTitle": {
+    "message": "Snelle zoekopdrachten"
+  },
+  "optionsIntro": {
+    "message": "Snelle zoekopdrachten zijn knoppen naast de zoekbalk van Gmail. Elk start een zoekopdracht met één klik."
+  },
+  "optionsAccount": {
+    "message": "Instellingen voor:"
+  },
+  "optionsAllAccounts": {
+    "message": "Alle accounts"
+  },
+  "optionsAdd": {
+    "message": "Snelle zoekopdracht toevoegen"
+  },
+  "optionsReset": {
+    "message": "Standaard herstellen"
+  },
+  "optionsSaved": {
+    "message": "Opgeslagen"
+  },
+  "optionsExamples": {
+    "message": "Zoekvoorbeelden"
+  },
+  "optionsName": {
+    "message": "Naam"
+  },
+  "optionsQuery": {
+    "message": "Gmail-zoekopdracht"
+  },
+  "optionsUp": {
+    "message": "Omhoog"
+  },
+  "optionsDown": {
+    "message": "Omlaag"
+  },
+  "optionsRemove": {
+    "message": "Verwijderen"
+  }
+}

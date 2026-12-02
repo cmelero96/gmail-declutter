@@ -1,0 +1,116 @@
+{
+  "extName": {
+    "message": "Gmail declutter"
+  },
+  "extDescription": {
+    "message": "Itinatago ang kalat sa Gmail: mga preview, badge, counter at iba pa. Magdagdag ng sarili mong one-click na paghahanap."
+  },
+  "commandToggle": {
+    "message": "I-on o i-off ang malinis na view"
+  },
+  "popupEnabled": {
+    "message": "Linisin ang Gmail"
+  },
+  "popupFocus": {
+    "message": "Focus mode"
+  },
+  "popupFocusHint": {
+    "message": "Itinatago nang sabay ang lahat sa ibaba"
+  },
+  "popupPreviews": {
+    "message": "Mga preview ng mensahe"
+  },
+  "previewsHide": {
+    "message": "Itago"
+  },
+  "previewsHover": {
+    "message": "Kapag naka-hover"
+  },
+  "previewsShow": {
+    "message": "Ipakita"
+  },
+  "popupHide": {
+    "message": "Itago"
+  },
+  "optImportant": {
+    "message": "Mga marker na “mahalaga”"
+  },
+  "optCategoryBadges": {
+    "message": "Mga badge na “bago” sa mga tab"
+  },
+  "optLabelChips": {
+    "message": "Mga label sa listahan"
+  },
+  "optAttachments": {
+    "message": "Mga attachment at paperclip"
+  },
+  "optUnreadBold": {
+    "message": "Bold na text ng hindi pa nabasa"
+  },
+  "optUnreadCounts": {
+    "message": "Mga counter ng hindi pa nabasa (menu at title)"
+  },
+  "optGemini": {
+    "message": "Button ng Gemini"
+  },
+  "optSidePanel": {
+    "message": "Kanang side panel"
+  },
+  "popupSeparate": {
+    "message": "Hiwalay na setting para sa $ACCOUNT$",
+    "placeholders": {
+      "account": {
+        "content": "$1",
+        "example": "name@example.com"
+      }
+    }
+  },
+  "popupEditSearches": {
+    "message": "I-edit ang mga mabilisang paghahanap"
+  },
+  "popupShortcut": {
+    "message": "Shortcut: {key}"
+  },
+  "searchMainUnread": {
+    "message": "Hindi pa nabasa (pangunahin)"
+  },
+  "optionsTitle": {
+    "message": "Mga mabilisang paghahanap"
+  },
+  "optionsIntro": {
+    "message": "Ang mga mabilisang paghahanap ay mga button sa tabi ng search bar ng Gmail. Bawat isa ay naghahanap sa isang click."
+  },
+  "optionsAccount": {
+    "message": "Mga setting para sa:"
+  },
+  "optionsAllAccounts": {
+    "message": "Lahat ng account"
+  },
+  "optionsAdd": {
+    "message": "Magdagdag ng mabilisang paghahanap"
+  },
+  "optionsReset": {
+    "message": "Ibalik ang default"
+  },
+  "optionsSaved": {
+    "message": "Na-save"
+  },
+  "optionsExamples": {
+    "message": "Mga halimbawa ng paghahanap"
+  },
+  "optionsName": {
+    "message": "Pangalan"
+  },
+  "optionsQuery": {
+    "message": "Paghahanap sa Gmail"
+  },
+  "optionsUp": {
+    "message": "Itaas"
+  },
+  "optionsDown": {
+    "message": "Ibaba"
+  },
+  "optionsRemove": {
+    "message": "Alisin"
+  }
+}

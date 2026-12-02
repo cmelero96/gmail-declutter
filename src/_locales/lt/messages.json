@@ -1,0 +1,116 @@
+{
+  "extName": {
+    "message": "Gmail declutter"
+  },
+  "extDescription": {
+    "message": "Paslepia nereikalingus „Gmail“ elementus: peržiūras, ženklelius, skaitiklius ir kt. Pridėkite savo paieškas vienu spustelėjimu."
+  },
+  "commandToggle": {
+    "message": "Įjungti arba išjungti tvarkingą rodinį"
+  },
+  "popupEnabled": {
+    "message": "Sutvarkyti „Gmail“"
+  },
+  "popupFocus": {
+    "message": "Susitelkimo režimas"
+  },
+  "popupFocusHint": {
+    "message": "Paslepia viską žemiau iš karto"
+  },
+  "popupPreviews": {
+    "message": "Laiškų peržiūros"
+  },
+  "previewsHide": {
+    "message": "Slėpti"
+  },
+  "previewsHover": {
+    "message": "Užvedus pelę"
+  },
+  "previewsShow": {
+    "message": "Rodyti"
+  },
+  "popupHide": {
+    "message": "Slėpti"
+  },
+  "optImportant": {
+    "message": "„Svarbu“ žymos"
+  },
+  "optCategoryBadges": {
+    "message": "„Nauji“ ženkleliai skirtukuose"
+  },
+  "optLabelChips": {
+    "message": "Etiketės sąraše"
+  },
+  "optAttachments": {
+    "message": "Priedai ir sąvaržėlės"
+  },
+  "optUnreadBold": {
+    "message": "Neskaitytų paryškintas tekstas"
+  },
+  "optUnreadCounts": {
+    "message": "Neskaitytų skaitikliai (meniu ir pavadinimas)"
+  },
+  "optGemini": {
+    "message": "Gemini mygtukas"
+  },
+  "optSidePanel": {
+    "message": "Dešinysis šoninis skydelis"
+  },
+  "popupSeparate": {
+    "message": "Atskiri nustatymai paskyrai $ACCOUNT$",
+    "placeholders": {
+      "account": {
+        "content": "$1",
+        "example": "name@example.com"
+      }
+    }
+  },
+  "popupEditSearches": {
+    "message": "Redaguoti greitąsias paieškas"
+  },
+  "popupShortcut": {
+    "message": "Spartusis klavišas: {key}"
+  },
+  "searchMainUnread": {
+    "message": "Neskaityti (pagrindiniai)"
+  },
+  "optionsTitle": {
+    "message": "Greitosios paieškos"
+  },
+  "optionsIntro": {
+    "message": "Greitosios paieškos yra mygtukai šalia „Gmail“ paieškos juostos. Kiekviena atlieka paiešką vienu spustelėjimu."
+  },
+  "optionsAccount": {
+    "message": "Nustatymai paskyrai:"
+  },
+  "optionsAllAccounts": {
+    "message": "Visos paskyros"
+  },
+  "optionsAdd": {
+    "message": "Pridėti greitąją paiešką"
+  },
+  "optionsReset": {
+    "message": "Atkurti numatytąją"
+  },
+  "optionsSaved": {
+    "message": "Išsaugota"
+  },
+  "optionsExamples": {
+    "message": "Paieškos pavyzdžiai"
+  },
+  "optionsName": {
+    "message": "Pavadinimas"
+  },
+  "optionsQuery": {
+    "message": "„Gmail“ paieška"
+  },
+  "optionsUp": {
+    "message": "Perkelti aukštyn"
+  },
+  "optionsDown": {
+    "message": "Perkelti žemyn"
+  },
+  "optionsRemove": {
+    "message": "Pašalinti"
+  }
+}

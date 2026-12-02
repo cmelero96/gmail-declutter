@@ -1,0 +1,116 @@
+{
+  "extName": {
+    "message": "Gmail declutter"
+  },
+  "extDescription": {
+    "message": "Κρύβει τα περιττά στο Gmail: προεπισκοπήσεις, σήματα, μετρητές κ.ά. Προσθέστε δικές σας αναζητήσεις με ένα κλικ."
+  },
+  "commandToggle": {
+    "message": "Ενεργοποίηση ή απενεργοποίηση της καθαρής προβολής"
+  },
+  "popupEnabled": {
+    "message": "Καθάρισμα Gmail"
+  },
+  "popupFocus": {
+    "message": "Λειτουργία εστίασης"
+  },
+  "popupFocusHint": {
+    "message": "Κρύβει όλα τα παρακάτω μαζί"
+  },
+  "popupPreviews": {
+    "message": "Προεπισκοπήσεις μηνυμάτων"
+  },
+  "previewsHide": {
+    "message": "Απόκρυψη"
+  },
+  "previewsHover": {
+    "message": "Στο πέρασμα του ποντικιού"
+  },
+  "previewsShow": {
+    "message": "Εμφάνιση"
+  },
+  "popupHide": {
+    "message": "Απόκρυψη"
+  },
+  "optImportant": {
+    "message": "Δείκτες «Σημαντικό»"
+  },
+  "optCategoryBadges": {
+    "message": "Σήματα «νέα» στις καρτέλες"
+  },
+  "optLabelChips": {
+    "message": "Ετικέτες στη λίστα"
+  },
+  "optAttachments": {
+    "message": "Συνημμένα και συνδετήρες"
+  },
+  "optUnreadBold": {
+    "message": "Έντονη γραφή μη αναγνωσμένων"
+  },
+  "optUnreadCounts": {
+    "message": "Μετρητές μη αναγνωσμένων (μενού και τίτλος)"
+  },
+  "optGemini": {
+    "message": "Κουμπί Gemini"
+  },
+  "optSidePanel": {
+    "message": "Δεξί πλαϊνό πλαίσιο"
+  },
+  "popupSeparate": {
+    "message": "Ξεχωριστές ρυθμίσεις για $ACCOUNT$",
+    "placeholders": {
+      "account": {
+        "content": "$1",
+        "example": "name@example.com"
+      }
+    }
+  },
+  "popupEditSearches": {
+    "message": "Επεξεργασία γρήγορων αναζητήσεων"
+  },
+  "popupShortcut": {
+    "message": "Συντόμευση: {key}"
+  },
+  "searchMainUnread": {
+    "message": "Μη αναγνωσμένα (κύρια)"
+  },
+  "optionsTitle": {
+    "message": "Γρήγορες αναζητήσεις"
+  },
+  "optionsIntro": {
+    "message": "Οι γρήγορες αναζητήσεις είναι κουμπιά δίπλα στη γραμμή αναζήτησης του Gmail. Η καθεμία κάνει αναζήτηση με ένα κλικ."
+  },
+  "optionsAccount": {
+    "message": "Ρυθμίσεις για:"
+  },
+  "optionsAllAccounts": {
+    "message": "Όλοι οι λογαριασμοί"
+  },
+  "optionsAdd": {
+    "message": "Προσθήκη γρήγορης αναζήτησης"
+  },
+  "optionsReset": {
+    "message": "Επαναφορά προεπιλογής"
+  },
+  "optionsSaved": {
+    "message": "Αποθηκεύτηκε"
+  },
+  "optionsExamples": {
+    "message": "Παραδείγματα αναζήτησης"
+  },
+  "optionsName": {
+    "message": "Όνομα"
+  },
+  "optionsQuery": {
+    "message": "Αναζήτηση Gmail"
+  },
+  "optionsUp": {
+    "message": "Μετακίνηση πάνω"
+  },
+  "optionsDown": {
+    "message": "Μετακίνηση κάτω"
+  },
+  "optionsRemove": {
+    "message": "Κατάργηση"
+  }
+}

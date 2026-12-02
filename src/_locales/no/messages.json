@@ -1,0 +1,116 @@
+{
+  "extName": {
+    "message": "Gmail declutter"
+  },
+  "extDescription": {
+    "message": "Skjuler unødvendige ting i Gmail: forhåndsvisninger, merker, tellere med mer. Legg til egne søk med ett klikk."
+  },
+  "commandToggle": {
+    "message": "Slå den ryddige visningen av eller på"
+  },
+  "popupEnabled": {
+    "message": "Rydd opp i Gmail"
+  },
+  "popupFocus": {
+    "message": "Fokusmodus"
+  },
+  "popupFocusHint": {
+    "message": "Skjuler alt nedenfor på én gang"
+  },
+  "popupPreviews": {
+    "message": "Forhåndsvisninger av meldinger"
+  },
+  "previewsHide": {
+    "message": "Skjul"
+  },
+  "previewsHover": {
+    "message": "Ved peking"
+  },
+  "previewsShow": {
+    "message": "Vis"
+  },
+  "popupHide": {
+    "message": "Skjul"
+  },
+  "optImportant": {
+    "message": "Markeringer for «viktig»"
+  },
+  "optCategoryBadges": {
+    "message": "Merker «nye» på fanene"
+  },
+  "optLabelChips": {
+    "message": "Etiketter i listen"
+  },
+  "optAttachments": {
+    "message": "Vedlegg og binders"
+  },
+  "optUnreadBold": {
+    "message": "Fet skrift for uleste"
+  },
+  "optUnreadCounts": {
+    "message": "Tellere for uleste (meny og tittel)"
+  },
+  "optGemini": {
+    "message": "Gemini-knappen"
+  },
+  "optSidePanel": {
+    "message": "Høyre sidepanel"
+  },
+  "popupSeparate": {
+    "message": "Egne innstillinger for $ACCOUNT$",
+    "placeholders": {
+      "account": {
+        "content": "$1",
+        "example": "name@example.com"
+      }
+    }
+  },
+  "popupEditSearches": {
+    "message": "Rediger hurtigsøk"
+  },
+  "popupShortcut": {
+    "message": "Snarvei: {key}"
+  },
+  "searchMainUnread": {
+    "message": "Uleste (primære)"
+  },
+  "optionsTitle": {
+    "message": "Hurtigsøk"
+  },
+  "optionsIntro": {
+    "message": "Hurtigsøk er knapper ved siden av søkefeltet i Gmail. Hver av dem søker med ett klikk."
+  },
+  "optionsAccount": {
+    "message": "Innstillinger for:"
+  },
+  "optionsAllAccounts": {
+    "message": "Alle kontoer"
+  },
+  "optionsAdd": {
+    "message": "Legg til et hurtigsøk"
+  },
+  "optionsReset": {
+    "message": "Gjenopprett standard"
+  },
+  "optionsSaved": {
+    "message": "Lagret"
+  },
+  "optionsExamples": {
+    "message": "Søkeeksempler"
+  },
+  "optionsName": {
+    "message": "Navn"
+  },
+  "optionsQuery": {
+    "message": "Gmail-søk"
+  },
+  "optionsUp": {
+    "message": "Flytt opp"
+  },
+  "optionsDown": {
+    "message": "Flytt ned"
+  },
+  "optionsRemove": {
+    "message": "Fjern"
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "extName": {
+    "message": "Gmail declutter"
+  },
+  "extDescription": {
+    "message": "Nascondi il superfluo in Gmail: anteprime, badge, contatori e altro. Aggiungi le tue ricerche con un clic."
+  },
+  "commandToggle": {
+    "message": "Attiva o disattiva la vista ordinata"
+  },
+  "popupEnabled": {
+    "message": "Riordina Gmail"
+  },
+  "popupFocus": {
+    "message": "Modalità concentrazione"
+  },
+  "popupFocusHint": {
+    "message": "Nasconde tutto ciò che segue in una volta"
+  },
+  "popupPreviews": {
+    "message": "Anteprime dei messaggi"
+  },
+  "previewsHide": {
+    "message": "Nascondi"
+  },
+  "previewsHover": {
+    "message": "Al passaggio del mouse"
+  },
+  "previewsShow": {
+    "message": "Mostra"
+  },
+  "popupHide": {
+    "message": "Nascondi"
+  },
+  "optImportant": {
+    "message": "Indicatori di “importante”"
+  },
+  "optCategoryBadges": {
+    "message": "Badge “nuovi” sulle schede"
+  },
+  "optLabelChips": {
+    "message": "Etichette nell'elenco"
+  },
+  "optAttachments": {
+    "message": "Allegati e graffette"
+  },
+  "optUnreadBold": {
+    "message": "Grassetto dei non letti"
+  },
+  "optUnreadCounts": {
+    "message": "Contatori dei non letti (menu e titolo)"
+  },
+  "optGemini": {
+    "message": "Pulsante Gemini"
+  },
+  "optSidePanel": {
+    "message": "Pannello laterale destro"
+  },
+  "popupSeparate": {
+    "message": "Impostazioni separate per $ACCOUNT$",
+    "placeholders": {
+      "account": {
+        "content": "$1",
+        "example": "name@example.com"
+      }
+    }
+  },
+  "popupEditSearches": {
+    "message": "Modifica ricerche rapide"
+  },
+  "popupShortcut": {
+    "message": "Scorciatoia: {key}"
+  },
+  "searchMainUnread": {
+    "message": "Non letti principali"
+  },
+  "optionsTitle": {
+    "message": "Ricerche rapide"
+  },
+  "optionsIntro": {
+    "message": "Le ricerche rapide sono pulsanti accanto alla barra di ricerca di Gmail. Ognuna avvia una ricerca con un clic."
+  },
+  "optionsAccount": {
+    "message": "Impostazioni per:"
+  },
+  "optionsAllAccounts": {
+    "message": "Tutti gli account"
+  },
+  "optionsAdd": {
+    "message": "Aggiungi una ricerca rapida"
+  },
+  "optionsReset": {
+    "message": "Ripristina predefinita"
+  },
+  "optionsSaved": {
+    "message": "Salvato"
+  },
+  "optionsExamples": {
+    "message": "Esempi di ricerca"
+  },
+  "optionsName": {
+    "message": "Nome"
+  },
+  "optionsQuery": {
+    "message": "Ricerca Gmail"
+  },
+  "optionsUp": {
+    "message": "Sposta su"
+  },
+  "optionsDown": {
+    "message": "Sposta giù"
+  },
+  "optionsRemove": {
+    "message": "Rimuovi"
+  }
+}

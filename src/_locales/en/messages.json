@@ -1,0 +1,116 @@
+{
+  "extName": {
+    "message": "Gmail declutter"
+  },
+  "extDescription": {
+    "message": "Hide the clutter in Gmail: previews, badges, counters and more. Add your own one-click searches."
+  },
+  "commandToggle": {
+    "message": "Turn the decluttered view on or off"
+  },
+  "popupEnabled": {
+    "message": "Declutter Gmail"
+  },
+  "popupFocus": {
+    "message": "Focus mode"
+  },
+  "popupFocusHint": {
+    "message": "Hides everything below at once"
+  },
+  "popupPreviews": {
+    "message": "Message previews"
+  },
+  "previewsHide": {
+    "message": "Hide"
+  },
+  "previewsHover": {
+    "message": "On hover"
+  },
+  "previewsShow": {
+    "message": "Show"
+  },
+  "popupHide": {
+    "message": "Hide"
+  },
+  "optImportant": {
+    "message": "“Important” markers"
+  },
+  "optCategoryBadges": {
+    "message": "“New” badges on category tabs"
+  },
+  "optLabelChips": {
+    "message": "Label chips in the list"
+  },
+  "optAttachments": {
+    "message": "Attachment chips and icons"
+  },
+  "optUnreadBold": {
+    "message": "Bold text of unread mail"
+  },
+  "optUnreadCounts": {
+    "message": "Unread counters (menu and tab title)"
+  },
+  "optGemini": {
+    "message": "Gemini button"
+  },
+  "optSidePanel": {
+    "message": "Right side panel"
+  },
+  "popupSeparate": {
+    "message": "Separate settings for $ACCOUNT$",
+    "placeholders": {
+      "account": {
+        "content": "$1",
+        "example": "name@example.com"
+      }
+    }
+  },
+  "popupEditSearches": {
+    "message": "Edit quick searches"
+  },
+  "popupShortcut": {
+    "message": "Shortcut: {key}"
+  },
+  "searchMainUnread": {
+    "message": "Main unread"
+  },
+  "optionsTitle": {
+    "message": "Quick searches"
+  },
+  "optionsIntro": {
+    "message": "Quick searches are buttons next to the Gmail search bar. Each one runs a Gmail search in one click."
+  },
+  "optionsAccount": {
+    "message": "Settings for:"
+  },
+  "optionsAllAccounts": {
+    "message": "All accounts"
+  },
+  "optionsAdd": {
+    "message": "Add a quick search"
+  },
+  "optionsReset": {
+    "message": "Restore the default"
+  },
+  "optionsSaved": {
+    "message": "Saved"
+  },
+  "optionsExamples": {
+    "message": "Search examples"
+  },
+  "optionsName": {
+    "message": "Name"
+  },
+  "optionsQuery": {
+    "message": "Gmail search"
+  },
+  "optionsUp": {
+    "message": "Move up"
+  },
+  "optionsDown": {
+    "message": "Move down"
+  },
+  "optionsRemove": {
+    "message": "Remove"
+  }
+}

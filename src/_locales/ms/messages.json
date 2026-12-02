@@ -1,0 +1,116 @@
+{
+  "extName": {
+    "message": "Gmail declutter"
+  },
+  "extDescription": {
+    "message": "Menyembunyikan kesesakan dalam Gmail: pratonton, lencana, pembilang dan banyak lagi. Tambah carian sekali klik anda."
+  },
+  "commandToggle": {
+    "message": "Hidupkan atau matikan paparan kemas"
+  },
+  "popupEnabled": {
+    "message": "Kemaskan Gmail"
+  },
+  "popupFocus": {
+    "message": "Mod fokus"
+  },
+  "popupFocusHint": {
+    "message": "Menyembunyikan semua di bawah sekali gus"
+  },
+  "popupPreviews": {
+    "message": "Pratonton mesej"
+  },
+  "previewsHide": {
+    "message": "Sembunyikan"
+  },
+  "previewsHover": {
+    "message": "Semasa dihalakan"
+  },
+  "previewsShow": {
+    "message": "Tunjukkan"
+  },
+  "popupHide": {
+    "message": "Sembunyikan"
+  },
+  "optImportant": {
+    "message": "Penanda “penting”"
+  },
+  "optCategoryBadges": {
+    "message": "Lencana “baharu” pada tab"
+  },
+  "optLabelChips": {
+    "message": "Label dalam senarai"
+  },
+  "optAttachments": {
+    "message": "Lampiran dan klip kertas"
+  },
+  "optUnreadBold": {
+    "message": "Teks tebal mel belum dibaca"
+  },
+  "optUnreadCounts": {
+    "message": "Pembilang belum dibaca (menu dan tajuk)"
+  },
+  "optGemini": {
+    "message": "Butang Gemini"
+  },
+  "optSidePanel": {
+    "message": "Panel sisi kanan"
+  },
+  "popupSeparate": {
+    "message": "Tetapan berasingan untuk $ACCOUNT$",
+    "placeholders": {
+      "account": {
+        "content": "$1",
+        "example": "name@example.com"
+      }
+    }
+  },
+  "popupEditSearches": {
+    "message": "Edit carian pantas"
+  },
+  "popupShortcut": {
+    "message": "Pintasan: {key}"
+  },
+  "searchMainUnread": {
+    "message": "Belum dibaca (utama)"
+  },
+  "optionsTitle": {
+    "message": "Carian pantas"
+  },
+  "optionsIntro": {
+    "message": "Carian pantas ialah butang di sebelah bar carian Gmail. Setiap satu membuat carian dengan satu klik."
+  },
+  "optionsAccount": {
+    "message": "Tetapan untuk:"
+  },
+  "optionsAllAccounts": {
+    "message": "Semua akaun"
+  },
+  "optionsAdd": {
+    "message": "Tambah carian pantas"
+  },
+  "optionsReset": {
+    "message": "Pulihkan lalai"
+  },
+  "optionsSaved": {
+    "message": "Disimpan"
+  },
+  "optionsExamples": {
+    "message": "Contoh carian"
+  },
+  "optionsName": {
+    "message": "Nama"
+  },
+  "optionsQuery": {
+    "message": "Carian Gmail"
+  },
+  "optionsUp": {
+    "message": "Alih ke atas"
+  },
+  "optionsDown": {
+    "message": "Alih ke bawah"
+  },
+  "optionsRemove": {
+    "message": "Alih keluar"
+  }
+}

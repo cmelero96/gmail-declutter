@@ -1,0 +1,116 @@
+{
+  "extName": {
+    "message": "Gmail declutter"
+  },
+  "extDescription": {
+    "message": "Скрива излишното в Gmail: визуализации, значки, броячи и др. Добавете свои търсения с едно кликване."
+  },
+  "commandToggle": {
+    "message": "Включване или изключване на изчистения изглед"
+  },
+  "popupEnabled": {
+    "message": "Изчистване на Gmail"
+  },
+  "popupFocus": {
+    "message": "Режим на фокусиране"
+  },
+  "popupFocusHint": {
+    "message": "Скрива всичко по-долу наведнъж"
+  },
+  "popupPreviews": {
+    "message": "Визуализации на съобщенията"
+  },
+  "previewsHide": {
+    "message": "Скриване"
+  },
+  "previewsHover": {
+    "message": "При посочване"
+  },
+  "previewsShow": {
+    "message": "Показване"
+  },
+  "popupHide": {
+    "message": "Скриване"
+  },
+  "optImportant": {
+    "message": "Маркери „Важно“"
+  },
+  "optCategoryBadges": {
+    "message": "Значки „нови“ в разделите"
+  },
+  "optLabelChips": {
+    "message": "Етикети в списъка"
+  },
+  "optAttachments": {
+    "message": "Прикачени файлове и кламери"
+  },
+  "optUnreadBold": {
+    "message": "Удебелен текст на непрочетените"
+  },
+  "optUnreadCounts": {
+    "message": "Броячи на непрочетените (меню и заглавие)"
+  },
+  "optGemini": {
+    "message": "Бутон Gemini"
+  },
+  "optSidePanel": {
+    "message": "Десен страничен панел"
+  },
+  "popupSeparate": {
+    "message": "Отделни настройки за $ACCOUNT$",
+    "placeholders": {
+      "account": {
+        "content": "$1",
+        "example": "name@example.com"
+      }
+    }
+  },
+  "popupEditSearches": {
+    "message": "Редактиране на бързите търсения"
+  },
+  "popupShortcut": {
+    "message": "Клавишна комбинация: {key}"
+  },
+  "searchMainUnread": {
+    "message": "Непрочетени (основни)"
+  },
+  "optionsTitle": {
+    "message": "Бързи търсения"
+  },
+  "optionsIntro": {
+    "message": "Бързите търсения са бутони до лентата за търсене в Gmail. Всяко стартира търсене с едно кликване."
+  },
+  "optionsAccount": {
+    "message": "Настройки за:"
+  },
+  "optionsAllAccounts": {
+    "message": "Всички профили"
+  },
+  "optionsAdd": {
+    "message": "Добавяне на бързо търсене"
+  },
+  "optionsReset": {
+    "message": "Възстановяване на стандартното"
+  },
+  "optionsSaved": {
+    "message": "Запазено"
+  },
+  "optionsExamples": {
+    "message": "Примери за търсене"
+  },
+  "optionsName": {
+    "message": "Име"
+  },
+  "optionsQuery": {
+    "message": "Търсене в Gmail"
+  },
+  "optionsUp": {
+    "message": "Нагоре"
+  },
+  "optionsDown": {
+    "message": "Надолу"
+  },
+  "optionsRemove": {
+    "message": "Премахване"
+  }
+}

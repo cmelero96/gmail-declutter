@@ -1,0 +1,116 @@
+{
+  "extName": {
+    "message": "Gmail declutter"
+  },
+  "extDescription": {
+    "message": "Piilottaa Gmailin ylimääräiset: esikatselut, merkit, laskurit ja muuta. Lisää omia yhden napsautuksen hakuja."
+  },
+  "commandToggle": {
+    "message": "Selkeytetty näkymä päälle tai pois"
+  },
+  "popupEnabled": {
+    "message": "Selkeytä Gmail"
+  },
+  "popupFocus": {
+    "message": "Keskittymistila"
+  },
+  "popupFocusHint": {
+    "message": "Piilottaa kaiken alla olevan kerralla"
+  },
+  "popupPreviews": {
+    "message": "Viestien esikatselut"
+  },
+  "previewsHide": {
+    "message": "Piilota"
+  },
+  "previewsHover": {
+    "message": "Kohdistettaessa"
+  },
+  "previewsShow": {
+    "message": "Näytä"
+  },
+  "popupHide": {
+    "message": "Piilota"
+  },
+  "optImportant": {
+    "message": "Tärkeä-merkinnät"
+  },
+  "optCategoryBadges": {
+    "message": "”Uusi”-merkit välilehdillä"
+  },
+  "optLabelChips": {
+    "message": "Tunnisteet luettelossa"
+  },
+  "optAttachments": {
+    "message": "Liitteet ja paperiliittimet"
+  },
+  "optUnreadBold": {
+    "message": "Lukemattomien lihavointi"
+  },
+  "optUnreadCounts": {
+    "message": "Lukemattomien laskurit (valikko ja otsikko)"
+  },
+  "optGemini": {
+    "message": "Gemini-painike"
+  },
+  "optSidePanel": {
+    "message": "Oikea sivupaneeli"
+  },
+  "popupSeparate": {
+    "message": "Omat asetukset tilille $ACCOUNT$",
+    "placeholders": {
+      "account": {
+        "content": "$1",
+        "example": "name@example.com"
+      }
+    }
+  },
+  "popupEditSearches": {
+    "message": "Muokkaa pikahakuja"
+  },
+  "popupShortcut": {
+    "message": "Pikanäppäin: {key}"
+  },
+  "searchMainUnread": {
+    "message": "Lukemattomat (ensisijaiset)"
+  },
+  "optionsTitle": {
+    "message": "Pikahaut"
+  },
+  "optionsIntro": {
+    "message": "Pikahaut ovat painikkeita Gmailin hakupalkin vieressä. Jokainen tekee haun yhdellä napsautuksella."
+  },
+  "optionsAccount": {
+    "message": "Asetukset tilille:"
+  },
+  "optionsAllAccounts": {
+    "message": "Kaikki tilit"
+  },
+  "optionsAdd": {
+    "message": "Lisää pikahaku"
+  },
+  "optionsReset": {
+    "message": "Palauta oletus"
+  },
+  "optionsSaved": {
+    "message": "Tallennettu"
+  },
+  "optionsExamples": {
+    "message": "Hakuesimerkit"
+  },
+  "optionsName": {
+    "message": "Nimi"
+  },
+  "optionsQuery": {
+    "message": "Gmail-haku"
+  },
+  "optionsUp": {
+    "message": "Siirrä ylös"
+  },
+  "optionsDown": {
+    "message": "Siirrä alas"
+  },
+  "optionsRemove": {
+    "message": "Poista"
+  }
+}

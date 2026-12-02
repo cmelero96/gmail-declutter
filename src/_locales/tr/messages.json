@@ -1,0 +1,116 @@
+{
+  "extName": {
+    "message": "Gmail declutter"
+  },
+  "extDescription": {
+    "message": "Gmail'deki kalabalığı gizler: önizlemeler, rozetler, sayaçlar ve daha fazlası. Tek tıklık aramalarınızı ekleyin."
+  },
+  "commandToggle": {
+    "message": "Sade görünümü aç veya kapat"
+  },
+  "popupEnabled": {
+    "message": "Gmail'i sadeleştir"
+  },
+  "popupFocus": {
+    "message": "Odak modu"
+  },
+  "popupFocusHint": {
+    "message": "Aşağıdakilerin hepsini birden gizler"
+  },
+  "popupPreviews": {
+    "message": "Mesaj önizlemeleri"
+  },
+  "previewsHide": {
+    "message": "Gizle"
+  },
+  "previewsHover": {
+    "message": "Üzerine gelince"
+  },
+  "previewsShow": {
+    "message": "Göster"
+  },
+  "popupHide": {
+    "message": "Gizle"
+  },
+  "optImportant": {
+    "message": "“Önemli” işaretleri"
+  },
+  "optCategoryBadges": {
+    "message": "Sekmelerdeki “yeni” rozetleri"
+  },
+  "optLabelChips": {
+    "message": "Listedeki etiketler"
+  },
+  "optAttachments": {
+    "message": "Ekler ve ataş simgeleri"
+  },
+  "optUnreadBold": {
+    "message": "Okunmamışların kalın yazısı"
+  },
+  "optUnreadCounts": {
+    "message": "Okunmamış sayaçları (menü ve başlık)"
+  },
+  "optGemini": {
+    "message": "Gemini düğmesi"
+  },
+  "optSidePanel": {
+    "message": "Sağ yan panel"
+  },
+  "popupSeparate": {
+    "message": "$ACCOUNT$ için ayrı ayarlar",
+    "placeholders": {
+      "account": {
+        "content": "$1",
+        "example": "name@example.com"
+      }
+    }
+  },
+  "popupEditSearches": {
+    "message": "Hızlı aramaları düzenle"
+  },
+  "popupShortcut": {
+    "message": "Kısayol: {key}"
+  },
+  "searchMainUnread": {
+    "message": "Okunmamış (birincil)"
+  },
+  "optionsTitle": {
+    "message": "Hızlı aramalar"
+  },
+  "optionsIntro": {
+    "message": "Hızlı aramalar, Gmail arama çubuğunun yanındaki düğmelerdir. Her biri tek tıkla bir arama yapar."
+  },
+  "optionsAccount": {
+    "message": "Ayarlar:"
+  },
+  "optionsAllAccounts": {
+    "message": "Tüm hesaplar"
+  },
+  "optionsAdd": {
+    "message": "Hızlı arama ekle"
+  },
+  "optionsReset": {
+    "message": "Varsayılanı geri yükle"
+  },
+  "optionsSaved": {
+    "message": "Kaydedildi"
+  },
+  "optionsExamples": {
+    "message": "Arama örnekleri"
+  },
+  "optionsName": {
+    "message": "Ad"
+  },
+  "optionsQuery": {
+    "message": "Gmail araması"
+  },
+  "optionsUp": {
+    "message": "Yukarı taşı"
+  },
+  "optionsDown": {
+    "message": "Aşağı taşı"
+  },
+  "optionsRemove": {
+    "message": "Kaldır"
+  }
+}

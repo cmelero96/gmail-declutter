@@ -1,0 +1,116 @@
+{
+  "extName": {
+    "message": "Gmail declutter"
+  },
+  "extDescription": {
+    "message": "Skrije odvečno v Gmailu: predoglede, značke, števce in drugo. Dodajte svoja iskanja z enim klikom."
+  },
+  "commandToggle": {
+    "message": "Vklop ali izklop pospravljenega pogleda"
+  },
+  "popupEnabled": {
+    "message": "Pospravi Gmail"
+  },
+  "popupFocus": {
+    "message": "Način osredotočenosti"
+  },
+  "popupFocusHint": {
+    "message": "Naenkrat skrije vse spodaj"
+  },
+  "popupPreviews": {
+    "message": "Predogledi sporočil"
+  },
+  "previewsHide": {
+    "message": "Skrij"
+  },
+  "previewsHover": {
+    "message": "Ob premiku miške"
+  },
+  "previewsShow": {
+    "message": "Prikaži"
+  },
+  "popupHide": {
+    "message": "Skrij"
+  },
+  "optImportant": {
+    "message": "Oznake »pomembno«"
+  },
+  "optCategoryBadges": {
+    "message": "Značke »novo« na zavihkih"
+  },
+  "optLabelChips": {
+    "message": "Oznake na seznamu"
+  },
+  "optAttachments": {
+    "message": "Priloge in sponke"
+  },
+  "optUnreadBold": {
+    "message": "Krepko besedilo neprebranih"
+  },
+  "optUnreadCounts": {
+    "message": "Števci neprebranih (meni in naslov)"
+  },
+  "optGemini": {
+    "message": "Gumb Gemini"
+  },
+  "optSidePanel": {
+    "message": "Desna stranska plošča"
+  },
+  "popupSeparate": {
+    "message": "Ločene nastavitve za $ACCOUNT$",
+    "placeholders": {
+      "account": {
+        "content": "$1",
+        "example": "name@example.com"
+      }
+    }
+  },
+  "popupEditSearches": {
+    "message": "Uredi hitra iskanja"
+  },
+  "popupShortcut": {
+    "message": "Bližnjica: {key}"
+  },
+  "searchMainUnread": {
+    "message": "Neprebrano (glavno)"
+  },
+  "optionsTitle": {
+    "message": "Hitra iskanja"
+  },
+  "optionsIntro": {
+    "message": "Hitra iskanja so gumbi ob iskalni vrstici Gmaila. Vsak zažene iskanje z enim klikom."
+  },
+  "optionsAccount": {
+    "message": "Nastavitve za:"
+  },
+  "optionsAllAccounts": {
+    "message": "Vsi računi"
+  },
+  "optionsAdd": {
+    "message": "Dodaj hitro iskanje"
+  },
+  "optionsReset": {
+    "message": "Obnovi privzeto"
+  },
+  "optionsSaved": {
+    "message": "Shranjeno"
+  },
+  "optionsExamples": {
+    "message": "Primeri iskanja"
+  },
+  "optionsName": {
+    "message": "Ime"
+  },
+  "optionsQuery": {
+    "message": "Iskanje v Gmailu"
+  },
+  "optionsUp": {
+    "message": "Premakni gor"
+  },
+  "optionsDown": {
+    "message": "Premakni dol"
+  },
+  "optionsRemove": {
+    "message": "Odstrani"
+  }
+}

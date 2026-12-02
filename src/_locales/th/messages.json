@@ -1,0 +1,116 @@
+{
+  "extName": {
+    "message": "Gmail declutter"
+  },
+  "extDescription": {
+    "message": "ซ่อนสิ่งรกตาใน Gmail: ตัวอย่างข้อความ ป้าย ตัวนับ และอื่นๆ เพิ่มการค้นหาแบบคลิกเดียวของคุณเอง"
+  },
+  "commandToggle": {
+    "message": "เปิดหรือปิดมุมมองที่เรียบร้อย"
+  },
+  "popupEnabled": {
+    "message": "จัดระเบียบ Gmail"
+  },
+  "popupFocus": {
+    "message": "โหมดโฟกัส"
+  },
+  "popupFocusHint": {
+    "message": "ซ่อนทุกอย่างด้านล่างพร้อมกัน"
+  },
+  "popupPreviews": {
+    "message": "ตัวอย่างข้อความ"
+  },
+  "previewsHide": {
+    "message": "ซ่อน"
+  },
+  "previewsHover": {
+    "message": "เมื่อวางเมาส์"
+  },
+  "previewsShow": {
+    "message": "แสดง"
+  },
+  "popupHide": {
+    "message": "ซ่อน"
+  },
+  "optImportant": {
+    "message": "เครื่องหมาย “สำคัญ”"
+  },
+  "optCategoryBadges": {
+    "message": "ป้าย “ใหม่” บนแท็บ"
+  },
+  "optLabelChips": {
+    "message": "ป้ายกำกับในรายการ"
+  },
+  "optAttachments": {
+    "message": "ไฟล์แนบและคลิปหนีบกระดาษ"
+  },
+  "optUnreadBold": {
+    "message": "ตัวหนาของอีเมลที่ยังไม่อ่าน"
+  },
+  "optUnreadCounts": {
+    "message": "ตัวนับที่ยังไม่อ่าน (เมนูและชื่อแท็บ)"
+  },
+  "optGemini": {
+    "message": "ปุ่ม Gemini"
+  },
+  "optSidePanel": {
+    "message": "แผงด้านขวา"
+  },
+  "popupSeparate": {
+    "message": "การตั้งค่าแยกสำหรับ $ACCOUNT$",
+    "placeholders": {
+      "account": {
+        "content": "$1",
+        "example": "name@example.com"
+      }
+    }
+  },
+  "popupEditSearches": {
+    "message": "แก้ไขการค้นหาด่วน"
+  },
+  "popupShortcut": {
+    "message": "แป้นลัด: {key}"
+  },
+  "searchMainUnread": {
+    "message": "ยังไม่อ่าน (หลัก)"
+  },
+  "optionsTitle": {
+    "message": "การค้นหาด่วน"
+  },
+  "optionsIntro": {
+    "message": "การค้นหาด่วนคือปุ่มข้างแถบค้นหาของ Gmail แต่ละปุ่มค้นหาได้ในคลิกเดียว"
+  },
+  "optionsAccount": {
+    "message": "การตั้งค่าสำหรับ:"
+  },
+  "optionsAllAccounts": {
+    "message": "ทุกบัญชี"
+  },
+  "optionsAdd": {
+    "message": "เพิ่มการค้นหาด่วน"
+  },
+  "optionsReset": {
+    "message": "คืนค่าเริ่มต้น"
+  },
+  "optionsSaved": {
+    "message": "บันทึกแล้ว"
+  },
+  "optionsExamples": {
+    "message": "ตัวอย่างการค้นหา"
+  },
+  "optionsName": {
+    "message": "ชื่อ"
+  },
+  "optionsQuery": {
+    "message": "การค้นหาใน Gmail"
+  },
+  "optionsUp": {
+    "message": "ย้ายขึ้น"
+  },
+  "optionsDown": {
+    "message": "ย้ายลง"
+  },
+  "optionsRemove": {
+    "message": "นำออก"
+  }
+}

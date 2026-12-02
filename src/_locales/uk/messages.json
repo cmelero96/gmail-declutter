@@ -1,0 +1,116 @@
+{
+  "extName": {
+    "message": "Gmail declutter"
+  },
+  "extDescription": {
+    "message": "Приховує зайве в Gmail: попередній перегляд, значки, лічильники тощо. Додайте власні пошуки в один клік."
+  },
+  "commandToggle": {
+    "message": "Увімкнути або вимкнути чистий вигляд"
+  },
+  "popupEnabled": {
+    "message": "Очистити Gmail"
+  },
+  "popupFocus": {
+    "message": "Режим фокусування"
+  },
+  "popupFocusHint": {
+    "message": "Приховує все нижче одразу"
+  },
+  "popupPreviews": {
+    "message": "Попередній перегляд листів"
+  },
+  "previewsHide": {
+    "message": "Приховати"
+  },
+  "previewsHover": {
+    "message": "При наведенні"
+  },
+  "previewsShow": {
+    "message": "Показати"
+  },
+  "popupHide": {
+    "message": "Приховати"
+  },
+  "optImportant": {
+    "message": "Позначки «Важливе»"
+  },
+  "optCategoryBadges": {
+    "message": "Значки «нові» на вкладках"
+  },
+  "optLabelChips": {
+    "message": "Мітки в списку"
+  },
+  "optAttachments": {
+    "message": "Вкладення та скріпки"
+  },
+  "optUnreadBold": {
+    "message": "Жирний шрифт непрочитаних"
+  },
+  "optUnreadCounts": {
+    "message": "Лічильники непрочитаних (меню й заголовок)"
+  },
+  "optGemini": {
+    "message": "Кнопка Gemini"
+  },
+  "optSidePanel": {
+    "message": "Права бічна панель"
+  },
+  "popupSeparate": {
+    "message": "Окремі налаштування для $ACCOUNT$",
+    "placeholders": {
+      "account": {
+        "content": "$1",
+        "example": "name@example.com"
+      }
+    }
+  },
+  "popupEditSearches": {
+    "message": "Редагувати швидкі пошуки"
+  },
+  "popupShortcut": {
+    "message": "Комбінація клавіш: {key}"
+  },
+  "searchMainUnread": {
+    "message": "Непрочитані (основні)"
+  },
+  "optionsTitle": {
+    "message": "Швидкі пошуки"
+  },
+  "optionsIntro": {
+    "message": "Швидкі пошуки — це кнопки біля рядка пошуку Gmail. Кожна запускає пошук одним клацанням."
+  },
+  "optionsAccount": {
+    "message": "Налаштування для:"
+  },
+  "optionsAllAccounts": {
+    "message": "Усі облікові записи"
+  },
+  "optionsAdd": {
+    "message": "Додати швидкий пошук"
+  },
+  "optionsReset": {
+    "message": "Відновити типовий"
+  },
+  "optionsSaved": {
+    "message": "Збережено"
+  },
+  "optionsExamples": {
+    "message": "Приклади пошуку"
+  },
+  "optionsName": {
+    "message": "Назва"
+  },
+  "optionsQuery": {
+    "message": "Пошук у Gmail"
+  },
+  "optionsUp": {
+    "message": "Угору"
+  },
+  "optionsDown": {
+    "message": "Униз"
+  },
+  "optionsRemove": {
+    "message": "Видалити"
+  }
+}

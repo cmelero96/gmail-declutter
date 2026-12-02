@@ -1,0 +1,116 @@
+{
+  "extName": {
+    "message": "Gmail declutter"
+  },
+  "extDescription": {
+    "message": "Paslēpj lieko Gmail: priekšskatījumus, emblēmas, skaitītājus un citu. Pievienojiet savus meklējumus ar vienu klikšķi."
+  },
+  "commandToggle": {
+    "message": "Ieslēgt vai izslēgt sakopto skatu"
+  },
+  "popupEnabled": {
+    "message": "Sakopt Gmail"
+  },
+  "popupFocus": {
+    "message": "Fokusa režīms"
+  },
+  "popupFocusHint": {
+    "message": "Paslēpj visu zemāk uzreiz"
+  },
+  "popupPreviews": {
+    "message": "Ziņojumu priekšskatījumi"
+  },
+  "previewsHide": {
+    "message": "Paslēpt"
+  },
+  "previewsHover": {
+    "message": "Norādot"
+  },
+  "previewsShow": {
+    "message": "Rādīt"
+  },
+  "popupHide": {
+    "message": "Paslēpt"
+  },
+  "optImportant": {
+    "message": "Atzīmes “svarīgi”"
+  },
+  "optCategoryBadges": {
+    "message": "Emblēmas “jauni” cilnēs"
+  },
+  "optLabelChips": {
+    "message": "Iezīmes sarakstā"
+  },
+  "optAttachments": {
+    "message": "Pielikumi un saspraudes"
+  },
+  "optUnreadBold": {
+    "message": "Nelasīto treknraksts"
+  },
+  "optUnreadCounts": {
+    "message": "Nelasīto skaitītāji (izvēlne un virsraksts)"
+  },
+  "optGemini": {
+    "message": "Gemini poga"
+  },
+  "optSidePanel": {
+    "message": "Labais sānu panelis"
+  },
+  "popupSeparate": {
+    "message": "Atsevišķi iestatījumi kontam $ACCOUNT$",
+    "placeholders": {
+      "account": {
+        "content": "$1",
+        "example": "name@example.com"
+      }
+    }
+  },
+  "popupEditSearches": {
+    "message": "Rediģēt ātros meklējumus"
+  },
+  "popupShortcut": {
+    "message": "Īsinājumtaustiņš: {key}"
+  },
+  "searchMainUnread": {
+    "message": "Nelasītie (galvenie)"
+  },
+  "optionsTitle": {
+    "message": "Ātrie meklējumi"
+  },
+  "optionsIntro": {
+    "message": "Ātrie meklējumi ir pogas blakus Gmail meklēšanas joslai. Katra veic meklēšanu ar vienu klikšķi."
+  },
+  "optionsAccount": {
+    "message": "Iestatījumi kontam:"
+  },
+  "optionsAllAccounts": {
+    "message": "Visi konti"
+  },
+  "optionsAdd": {
+    "message": "Pievienot ātro meklējumu"
+  },
+  "optionsReset": {
+    "message": "Atjaunot noklusējumu"
+  },
+  "optionsSaved": {
+    "message": "Saglabāts"
+  },
+  "optionsExamples": {
+    "message": "Meklēšanas piemēri"
+  },
+  "optionsName": {
+    "message": "Nosaukums"
+  },
+  "optionsQuery": {
+    "message": "Gmail meklēšana"
+  },
+  "optionsUp": {
+    "message": "Pārvietot uz augšu"
+  },
+  "optionsDown": {
+    "message": "Pārvietot uz leju"
+  },
+  "optionsRemove": {
+    "message": "Noņemt"
+  }
+}

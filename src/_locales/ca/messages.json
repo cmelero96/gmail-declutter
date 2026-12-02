@@ -1,0 +1,116 @@
+{
+  "extName": {
+    "message": "Gmail declutter"
+  },
+  "extDescription": {
+    "message": "Amaga el que sobra a Gmail: previsualitzacions, insígnies, comptadors i més. Afegeix les teves cerques d'un clic."
+  },
+  "commandToggle": {
+    "message": "Activa o desactiva la vista neta"
+  },
+  "popupEnabled": {
+    "message": "Neteja Gmail"
+  },
+  "popupFocus": {
+    "message": "Mode concentració"
+  },
+  "popupFocusHint": {
+    "message": "Amaga tot el que hi ha a sota alhora"
+  },
+  "popupPreviews": {
+    "message": "Previsualitzacions dels missatges"
+  },
+  "previewsHide": {
+    "message": "Amaga"
+  },
+  "previewsHover": {
+    "message": "En passar el ratolí"
+  },
+  "previewsShow": {
+    "message": "Mostra"
+  },
+  "popupHide": {
+    "message": "Amaga"
+  },
+  "optImportant": {
+    "message": "Marcadors d'“important”"
+  },
+  "optCategoryBadges": {
+    "message": "Insígnies de “nous” a les pestanyes"
+  },
+  "optLabelChips": {
+    "message": "Etiquetes a la llista"
+  },
+  "optAttachments": {
+    "message": "Adjunts i icones de clip"
+  },
+  "optUnreadBold": {
+    "message": "Negreta dels no llegits"
+  },
+  "optUnreadCounts": {
+    "message": "Comptadors de no llegits (menú i títol)"
+  },
+  "optGemini": {
+    "message": "Botó de Gemini"
+  },
+  "optSidePanel": {
+    "message": "Tauler lateral dret"
+  },
+  "popupSeparate": {
+    "message": "Configuració pròpia per a $ACCOUNT$",
+    "placeholders": {
+      "account": {
+        "content": "$1",
+        "example": "name@example.com"
+      }
+    }
+  },
+  "popupEditSearches": {
+    "message": "Edita les cerques ràpides"
+  },
+  "popupShortcut": {
+    "message": "Drecera: {key}"
+  },
+  "searchMainUnread": {
+    "message": "No llegits principals"
+  },
+  "optionsTitle": {
+    "message": "Cerques ràpides"
+  },
+  "optionsIntro": {
+    "message": "Les cerques ràpides són botons al costat de la barra de cerca de Gmail. Cadascuna fa una cerca amb un clic."
+  },
+  "optionsAccount": {
+    "message": "Configuració per a:"
+  },
+  "optionsAllAccounts": {
+    "message": "Tots els comptes"
+  },
+  "optionsAdd": {
+    "message": "Afegeix una cerca ràpida"
+  },
+  "optionsReset": {
+    "message": "Restableix la predeterminada"
+  },
+  "optionsSaved": {
+    "message": "Desat"
+  },
+  "optionsExamples": {
+    "message": "Exemples de cerca"
+  },
+  "optionsName": {
+    "message": "Nom"
+  },
+  "optionsQuery": {
+    "message": "Cerca de Gmail"
+  },
+  "optionsUp": {
+    "message": "Puja"
+  },
+  "optionsDown": {
+    "message": "Baixa"
+  },
+  "optionsRemove": {
+    "message": "Elimina"
+  }
+}

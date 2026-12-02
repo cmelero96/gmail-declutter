@@ -1,0 +1,116 @@
+{
+  "extName": {
+    "message": "Gmail declutter"
+  },
+  "extDescription": {
+    "message": "Elrejti a felesleget a Gmailben: előnézeteket, jelvényeket, számlálókat és mást. Saját, egykattintásos keresések."
+  },
+  "commandToggle": {
+    "message": "A rendezett nézet be- vagy kikapcsolása"
+  },
+  "popupEnabled": {
+    "message": "Gmail rendezése"
+  },
+  "popupFocus": {
+    "message": "Fókusz mód"
+  },
+  "popupFocusHint": {
+    "message": "Egyszerre elrejt mindent alább"
+  },
+  "popupPreviews": {
+    "message": "Üzenetelőnézetek"
+  },
+  "previewsHide": {
+    "message": "Elrejtés"
+  },
+  "previewsHover": {
+    "message": "Rámutatáskor"
+  },
+  "previewsShow": {
+    "message": "Megjelenítés"
+  },
+  "popupHide": {
+    "message": "Elrejtés"
+  },
+  "optImportant": {
+    "message": "„Fontos” jelölők"
+  },
+  "optCategoryBadges": {
+    "message": "„Új” jelvények a lapokon"
+  },
+  "optLabelChips": {
+    "message": "Címkék a listában"
+  },
+  "optAttachments": {
+    "message": "Mellékletek és gemkapcsok"
+  },
+  "optUnreadBold": {
+    "message": "Olvasatlanok félkövér szövege"
+  },
+  "optUnreadCounts": {
+    "message": "Olvasatlan-számlálók (menü és cím)"
+  },
+  "optGemini": {
+    "message": "Gemini gomb"
+  },
+  "optSidePanel": {
+    "message": "Jobb oldali panel"
+  },
+  "popupSeparate": {
+    "message": "Külön beállítások ehhez: $ACCOUNT$",
+    "placeholders": {
+      "account": {
+        "content": "$1",
+        "example": "name@example.com"
+      }
+    }
+  },
+  "popupEditSearches": {
+    "message": "Gyorskeresések szerkesztése"
+  },
+  "popupShortcut": {
+    "message": "Billentyűparancs: {key}"
+  },
+  "searchMainUnread": {
+    "message": "Olvasatlanok (elsődleges)"
+  },
+  "optionsTitle": {
+    "message": "Gyorskeresések"
+  },
+  "optionsIntro": {
+    "message": "A gyorskeresések gombok a Gmail keresősávja mellett. Mindegyik egy kattintással elindít egy keresést."
+  },
+  "optionsAccount": {
+    "message": "Beállítások ehhez:"
+  },
+  "optionsAllAccounts": {
+    "message": "Minden fiók"
+  },
+  "optionsAdd": {
+    "message": "Gyorskeresés hozzáadása"
+  },
+  "optionsReset": {
+    "message": "Alapértelmezés visszaállítása"
+  },
+  "optionsSaved": {
+    "message": "Mentve"
+  },
+  "optionsExamples": {
+    "message": "Keresési példák"
+  },
+  "optionsName": {
+    "message": "Név"
+  },
+  "optionsQuery": {
+    "message": "Gmail-keresés"
+  },
+  "optionsUp": {
+    "message": "Fel"
+  },
+  "optionsDown": {
+    "message": "Le"
+  },
+  "optionsRemove": {
+    "message": "Eltávolítás"
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "extName": {
+    "message": "Gmail declutter"
+  },
+  "extDescription": {
+    "message": "Döljer onödigt i Gmail: förhandsvisningar, märken, räknare med mera. Lägg till egna sökningar med ett klick."
+  },
+  "commandToggle": {
+    "message": "Slå på eller av den rensade vyn"
+  },
+  "popupEnabled": {
+    "message": "Rensa Gmail"
+  },
+  "popupFocus": {
+    "message": "Fokusläge"
+  },
+  "popupFocusHint": {
+    "message": "Döljer allt nedan på en gång"
+  },
+  "popupPreviews": {
+    "message": "Förhandsvisningar av meddelanden"
+  },
+  "previewsHide": {
+    "message": "Dölj"
+  },
+  "previewsHover": {
+    "message": "Vid hovring"
+  },
+  "previewsShow": {
+    "message": "Visa"
+  },
+  "popupHide": {
+    "message": "Dölj"
+  },
+  "optImportant": {
+    "message": "Markeringar för ”viktigt”"
+  },
+  "optCategoryBadges": {
+    "message": "Märken ”nya” på flikarna"
+  },
+  "optLabelChips": {
+    "message": "Etiketter i listan"
+  },
+  "optAttachments": {
+    "message": "Bilagor och gem"
+  },
+  "optUnreadBold": {
+    "message": "Fetstil för olästa"
+  },
+  "optUnreadCounts": {
+    "message": "Räknare för olästa (meny och titel)"
+  },
+  "optGemini": {
+    "message": "Gemini-knappen"
+  },
+  "optSidePanel": {
+    "message": "Högra sidopanelen"
+  },
+  "popupSeparate": {
+    "message": "Egna inställningar för $ACCOUNT$",
+    "placeholders": {
+      "account": {
+        "content": "$1",
+        "example": "name@example.com"
+      }
+    }
+  },
+  "popupEditSearches": {
+    "message": "Redigera snabbsökningar"
+  },
+  "popupShortcut": {
+    "message": "Kortkommando: {key}"
+  },
+  "searchMainUnread": {
+    "message": "Olästa (primära)"
+  },
+  "optionsTitle": {
+    "message": "Snabbsökningar"
+  },
+  "optionsIntro": {
+    "message": "Snabbsökningar är knappar bredvid Gmails sökfält. Varje knapp gör en sökning med ett klick."
+  },
+  "optionsAccount": {
+    "message": "Inställningar för:"
+  },
+  "optionsAllAccounts": {
+    "message": "Alla konton"
+  },
+  "optionsAdd": {
+    "message": "Lägg till en snabbsökning"
+  },
+  "optionsReset": {
+    "message": "Återställ standard"
+  },
+  "optionsSaved": {
+    "message": "Sparat"
+  },
+  "optionsExamples": {
+    "message": "Sökexempel"
+  },
+  "optionsName": {
+    "message": "Namn"
+  },
+  "optionsQuery": {
+    "message": "Gmail-sökning"
+  },
+  "optionsUp": {
+    "message": "Flytta upp"
+  },
+  "optionsDown": {
+    "message": "Flytta ned"
+  },
+  "optionsRemove": {
+    "message": "Ta bort"
+  }
+}

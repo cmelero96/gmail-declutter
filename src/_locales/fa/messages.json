@@ -1,0 +1,116 @@
+{
+  "extName": {
+    "message": "Gmail declutter"
+  },
+  "extDescription": {
+    "message": "شلوغی Gmail را پنهان می‌کند: پیش‌نمایش‌ها، نشان‌ها، شمارنده‌ها و بیشتر. جستجوهای یک‌کلیکی خودتان را اضافه کنید."
+  },
+  "commandToggle": {
+    "message": "روشن یا خاموش کردن نمای مرتب"
+  },
+  "popupEnabled": {
+    "message": "مرتب کردن Gmail"
+  },
+  "popupFocus": {
+    "message": "حالت تمرکز"
+  },
+  "popupFocusHint": {
+    "message": "همهٔ موارد زیر را یکجا پنهان می‌کند"
+  },
+  "popupPreviews": {
+    "message": "پیش‌نمایش پیام‌ها"
+  },
+  "previewsHide": {
+    "message": "پنهان"
+  },
+  "previewsHover": {
+    "message": "هنگام نگه‌داشتن نشانگر"
+  },
+  "previewsShow": {
+    "message": "نمایش"
+  },
+  "popupHide": {
+    "message": "پنهان"
+  },
+  "optImportant": {
+    "message": "نشانگرهای «مهم»"
+  },
+  "optCategoryBadges": {
+    "message": "نشان‌های «جدید» در برگه‌ها"
+  },
+  "optLabelChips": {
+    "message": "برچسب‌ها در فهرست"
+  },
+  "optAttachments": {
+    "message": "پیوست‌ها و گیره‌ها"
+  },
+  "optUnreadBold": {
+    "message": "متن پررنگ نخوانده‌ها"
+  },
+  "optUnreadCounts": {
+    "message": "شمارنده‌های نخوانده (منو و عنوان)"
+  },
+  "optGemini": {
+    "message": "دکمهٔ Gemini"
+  },
+  "optSidePanel": {
+    "message": "پانل کناری راست"
+  },
+  "popupSeparate": {
+    "message": "تنظیمات جداگانه برای $ACCOUNT$",
+    "placeholders": {
+      "account": {
+        "content": "$1",
+        "example": "name@example.com"
+      }
+    }
+  },
+  "popupEditSearches": {
+    "message": "ویرایش جستجوهای سریع"
+  },
+  "popupShortcut": {
+    "message": "میان‌بر: {key}"
+  },
+  "searchMainUnread": {
+    "message": "نخوانده‌ها (اصلی)"
+  },
+  "optionsTitle": {
+    "message": "جستجوهای سریع"
+  },
+  "optionsIntro": {
+    "message": "جستجوهای سریع دکمه‌هایی کنار نوار جستجوی Gmail هستند. هرکدام با یک کلیک جستجو می‌کند."
+  },
+  "optionsAccount": {
+    "message": "تنظیمات برای:"
+  },
+  "optionsAllAccounts": {
+    "message": "همهٔ حساب‌ها"
+  },
+  "optionsAdd": {
+    "message": "افزودن جستجوی سریع"
+  },
+  "optionsReset": {
+    "message": "بازگرداندن پیش‌فرض"
+  },
+  "optionsSaved": {
+    "message": "ذخیره شد"
+  },
+  "optionsExamples": {
+    "message": "نمونه‌های جستجو"
+  },
+  "optionsName": {
+    "message": "نام"
+  },
+  "optionsQuery": {
+    "message": "جستجوی Gmail"
+  },
+  "optionsUp": {
+    "message": "انتقال به بالا"
+  },
+  "optionsDown": {
+    "message": "انتقال به پایین"
+  },
+  "optionsRemove": {
+    "message": "حذف"
+  }
+}

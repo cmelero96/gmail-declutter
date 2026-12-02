@@ -1,0 +1,116 @@
+{
+  "extName": {
+    "message": "Gmail declutter"
+  },
+  "extDescription": {
+    "message": "隐藏 Gmail 中的杂乱内容：预览、徽章、计数器等。添加你自己的一键搜索。"
+  },
+  "commandToggle": {
+    "message": "开启或关闭整洁视图"
+  },
+  "popupEnabled": {
+    "message": "整理 Gmail"
+  },
+  "popupFocus": {
+    "message": "专注模式"
+  },
+  "popupFocusHint": {
+    "message": "一次性隐藏下方所有内容"
+  },
+  "popupPreviews": {
+    "message": "邮件预览"
+  },
+  "previewsHide": {
+    "message": "隐藏"
+  },
+  "previewsHover": {
+    "message": "悬停时"
+  },
+  "previewsShow": {
+    "message": "显示"
+  },
+  "popupHide": {
+    "message": "隐藏"
+  },
+  "optImportant": {
+    "message": "“重要”标记"
+  },
+  "optCategoryBadges": {
+    "message": "标签页上的“新邮件”徽章"
+  },
+  "optLabelChips": {
+    "message": "列表中的标签"
+  },
+  "optAttachments": {
+    "message": "附件和回形针图标"
+  },
+  "optUnreadBold": {
+    "message": "未读邮件的粗体"
+  },
+  "optUnreadCounts": {
+    "message": "未读计数（菜单和标题）"
+  },
+  "optGemini": {
+    "message": "Gemini 按钮"
+  },
+  "optSidePanel": {
+    "message": "右侧边栏"
+  },
+  "popupSeparate": {
+    "message": "为 $ACCOUNT$ 单独设置",
+    "placeholders": {
+      "account": {
+        "content": "$1",
+        "example": "name@example.com"
+      }
+    }
+  },
+  "popupEditSearches": {
+    "message": "编辑快速搜索"
+  },
+  "popupShortcut": {
+    "message": "快捷键：{key}"
+  },
+  "searchMainUnread": {
+    "message": "主要未读"
+  },
+  "optionsTitle": {
+    "message": "快速搜索"
+  },
+  "optionsIntro": {
+    "message": "快速搜索是 Gmail 搜索栏旁边的按钮。每个按钮一键执行一次搜索。"
+  },
+  "optionsAccount": {
+    "message": "设置对象："
+  },
+  "optionsAllAccounts": {
+    "message": "所有账号"
+  },
+  "optionsAdd": {
+    "message": "添加快速搜索"
+  },
+  "optionsReset": {
+    "message": "恢复默认"
+  },
+  "optionsSaved": {
+    "message": "已保存"
+  },
+  "optionsExamples": {
+    "message": "搜索示例"
+  },
+  "optionsName": {
+    "message": "名称"
+  },
+  "optionsQuery": {
+    "message": "Gmail 搜索"
+  },
+  "optionsUp": {
+    "message": "上移"
+  },
+  "optionsDown": {
+    "message": "下移"
+  },
+  "optionsRemove": {
+    "message": "移除"
+  }
+}

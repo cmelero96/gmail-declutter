@@ -1,0 +1,116 @@
+{
+  "extName": {
+    "message": "Gmail declutter"
+  },
+  "extDescription": {
+    "message": "Menyembunyikan kekacauan di Gmail: pratinjau, lencana, penghitung, dan lainnya. Tambahkan penelusuran sekali klik Anda."
+  },
+  "commandToggle": {
+    "message": "Aktifkan atau nonaktifkan tampilan rapi"
+  },
+  "popupEnabled": {
+    "message": "Rapikan Gmail"
+  },
+  "popupFocus": {
+    "message": "Mode fokus"
+  },
+  "popupFocusHint": {
+    "message": "Menyembunyikan semua di bawah sekaligus"
+  },
+  "popupPreviews": {
+    "message": "Pratinjau pesan"
+  },
+  "previewsHide": {
+    "message": "Sembunyikan"
+  },
+  "previewsHover": {
+    "message": "Saat diarahkan"
+  },
+  "previewsShow": {
+    "message": "Tampilkan"
+  },
+  "popupHide": {
+    "message": "Sembunyikan"
+  },
+  "optImportant": {
+    "message": "Penanda “penting”"
+  },
+  "optCategoryBadges": {
+    "message": "Lencana “baru” di tab"
+  },
+  "optLabelChips": {
+    "message": "Label di daftar"
+  },
+  "optAttachments": {
+    "message": "Lampiran dan ikon klip"
+  },
+  "optUnreadBold": {
+    "message": "Teks tebal email belum dibaca"
+  },
+  "optUnreadCounts": {
+    "message": "Penghitung belum dibaca (menu dan judul)"
+  },
+  "optGemini": {
+    "message": "Tombol Gemini"
+  },
+  "optSidePanel": {
+    "message": "Panel samping kanan"
+  },
+  "popupSeparate": {
+    "message": "Setelan terpisah untuk $ACCOUNT$",
+    "placeholders": {
+      "account": {
+        "content": "$1",
+        "example": "name@example.com"
+      }
+    }
+  },
+  "popupEditSearches": {
+    "message": "Edit penelusuran cepat"
+  },
+  "popupShortcut": {
+    "message": "Pintasan: {key}"
+  },
+  "searchMainUnread": {
+    "message": "Belum dibaca (utama)"
+  },
+  "optionsTitle": {
+    "message": "Penelusuran cepat"
+  },
+  "optionsIntro": {
+    "message": "Penelusuran cepat adalah tombol di samping kotak penelusuran Gmail. Masing-masing menelusuri dengan sekali klik."
+  },
+  "optionsAccount": {
+    "message": "Setelan untuk:"
+  },
+  "optionsAllAccounts": {
+    "message": "Semua akun"
+  },
+  "optionsAdd": {
+    "message": "Tambahkan penelusuran cepat"
+  },
+  "optionsReset": {
+    "message": "Pulihkan default"
+  },
+  "optionsSaved": {
+    "message": "Disimpan"
+  },
+  "optionsExamples": {
+    "message": "Contoh penelusuran"
+  },
+  "optionsName": {
+    "message": "Nama"
+  },
+  "optionsQuery": {
+    "message": "Penelusuran Gmail"
+  },
+  "optionsUp": {
+    "message": "Pindahkan ke atas"
+  },
+  "optionsDown": {
+    "message": "Pindahkan ke bawah"
+  },
+  "optionsRemove": {
+    "message": "Hapus"
+  }
+}

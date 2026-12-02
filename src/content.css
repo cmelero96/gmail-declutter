@@ -1,0 +1,103 @@
+/* Each option is a class on <html>, set by content.js. CSS hides the elements
+   as soon as Gmail draws them, so nothing flashes and no script has to watch
+   every change in the page. Class names are Gmail's own; they have been stable
+   for years, and were checked against Gmail on 2 December 2026. */
+
+/* Message previews: hidden, or shown only on the row under the mouse. */
+html.gd-on.gd-previews-hide tr.zA .y2,
+html.gd-on.gd-previews-hover tr.zA:not(:hover) .y2 {
+  display: none !important;
+}
+
+/* "Important" markers. */
+html.gd-on.gd-important tr.zA td.WA,
+html.gd-on.gd-important tr.zA .pG {
+  display: none !important;
+}
+
+/* "N new" badges on the category tabs (marked by content.js). */
+html.gd-on.gd-categoryBadges .gd-tab-badge {
+  display: none !important;
+}
+
+/* Label chips in the message list. */
+html.gd-on.gd-labelChips tr.zA .yi {
+  display: none !important;
+}
+
+/* Attachment chips and paperclip icons in the message list. */
+html.gd-on.gd-attachments tr.zA .brd,
+html.gd-on.gd-attachments tr.zA .aZo,
+html.gd-on.gd-attachments tr.zA td.yf img {
+  display: none !important;
+}
+
+/* Bold text of unread messages, and of labels with unread messages. */
+html.gd-on.gd-unreadBold tr.zE :is(.zF, .bqe, .bq3),
+html.gd-on.gd-unreadBold .nU.n1 .n0 {
+  font-weight: 400 !important;
+}
+
+/* Unread counters in the left menu (the tab title is handled by content.js). */
+html.gd-on.gd-unreadCounts .aim .bsU {
+  display: none !important;
+}
+
+/* Gemini button in the header. */
+html.gd-on.gd-gemini button[aria-label*="Gemini"] {
+  display: none !important;
+}
+
+/* Right side panel: the app icon strip and the open panel. */
+html.gd-on.gd-sidePanel .bAw,
+html.gd-on.gd-sidePanel .brC-brG {
+  display: none !important;
+}
+
+/* Quick search chips next to the search bar. They take their colors from
+   Gmail's header, so they follow its light and dark themes. */
+.gd-search-row {
+  display: flex !important;
+  align-items: center;
+  column-gap: 8px;
+}
+
+.gd-search-row > #aso_search_form_anchor {
+  flex-grow: 1;
+}
+
+.gd-chips {
+  display: flex;
+  flex-shrink: 1;
+  gap: 6px;
+  min-width: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.gd-chip {
+  flex-shrink: 0;
+  height: 32px;
+  padding: 0 14px;
+  border: 1px solid color-mix(in srgb, currentColor 25%, transparent);
+  border-radius: 16px;
+  background: transparent;
+  color: inherit;
+  font: 500 14px/30px "Google Sans", Roboto, Arial, sans-serif;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.gd-chip:hover {
+  background: color-mix(in srgb, currentColor 8%, transparent);
+}
+
+.gd-chip:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 1px;
+}
+
+.gd-chip[aria-pressed="true"] {
+  border-color: transparent;
+  background: color-mix(in srgb, currentColor 16%, transparent);
+}

@@ -1,120 +1,145 @@
-(function() {
-  const messagePreviewsSelector = "table[id] tr td[id][role='gridcell'] div + span[id]";
-  const importantIconsSelector = "table[id] tr > td[jsaction][jscontroller]";
-  const searchFormSelector = "#aso_search_form_anchor"
-  const mainUnreadQuery = "is:unread category:primary"
-  let hideMessagePreviews = true;
-  let hideImportantIcons = true;
+(() => {
+  if (globalThis.gdContentLoaded) return;
+  globalThis.gdContentLoaded = true;
 
-  function setupSearchShortcut() {
-    const searchForm = document.querySelector(searchFormSelector);
-    if (!searchForm || !searchForm.parentElement) {
-      console.error("Gmail Declutter Error - Search form not found");
+  const { HIDE_OPTIONS, DEFAULTS, loadFor, accountFromTitle } = gdSettings;
+  const root = document.documentElement;
+  const t = (key) => chrome.i18n.getMessage(key);
+  const SEARCH_FORM = "#aso_search_form_anchor";
+  const TITLE_COUNT = /\s*\(\d[\d.,\s]*\)/;
+
+  let settings = DEFAULTS;
+  let account = null;
+
+  // --- Classes on <html> ---
+
+  function applyClasses() {
+    const hideAll = settings.focus;
+    root.classList.toggle("gd-on", settings.enabled);
+    root.classList.toggle("gd-previews-hide", hideAll || settings.previews === "hide");
+    root.classList.toggle("gd-previews-hover", !hideAll && settings.previews === "hover");
+    for (const option of HIDE_OPTIONS) root.classList.toggle(`gd-${option}`, hideAll || settings[option]);
+  }
+
+  const isOn = (option) => settings.enabled && root.classList.contains(`gd-${option}`);
+
+  // The stylesheet is in place before Gmail draws anything; these classes make
+  // the default options work before the stored settings arrive.
+  applyClasses();
+
+  // --- Unread count in the tab title ---
+
+  function cleanTitle() {
+    if (!isOn("unreadCounts") || !TITLE_COUNT.test(document.title)) return;
+    document.title = document.title.replace(TITLE_COUNT, "");
+  }
+
+  // --- "N new" badges on the category tabs ---
+
+  // A badge is a leaf element inside a tab whose whole text is a number and a
+  // word ("6 new", "6 nuevos"). Its classes are not stable, so it is found by
+  // its shape, and only inside the few tab elements.
+  function markTabBadges() {
+    if (!isOn("categoryBadges")) return;
+    for (const el of document.querySelectorAll("[role='tab'] *:not(.gd-tab-badge)")) {
+      if (el.childElementCount === 0 && /^\d[\d.,]*\s+\p{L}+$/u.test(el.textContent.trim())) {
+        el.classList.add("gd-tab-badge");
+      }
+    }
+  }
+
+  // --- Quick search chips ---
+
+  function currentQuery() {
+    const match = location.hash.match(/^#search\/([^/]*)/);
+    return match ? decodeURIComponent(match[1].replace(/\+/g, " ")).trim() : null;
+  }
+
+  function searchHash(query) {
+    return `#search/${encodeURIComponent(query.trim()).replace(/%20/g, "+")}`;
+  }
+
+  function renderChips() {
+    const form = document.querySelector(SEARCH_FORM);
+    const row = form?.parentElement;
+    if (!row) return;
+    let chips = row.querySelector(":scope > .gd-chips");
+    const searches = settings.enabled ? settings.quickSearches.filter((s) => s.query?.trim()) : [];
+    if (!searches.length) {
+      chips?.remove();
+      row.classList.remove("gd-search-row");
       return;
     }
-    const searchInput = searchForm.querySelector('input:not([disabled])');
-    if (!searchInput)  {
-      console.error("Gmail Declutter Error - Search input not found");
-      return;
-    };
-    
-    searchForm.parentElement.style.display = 'flex';
-    searchForm.parentElement.style.columnGap = '8px';
-    searchForm.style.flexGrow = '1';
-    
-    // Check if button already exists
-    let button = document.getElementById('main-unread-shortcut-button');
-    let span = document.getElementById('main-unread-shortcut-span');
-    
-    if (!button) {
-      // Create button only if it doesn't exist
-      button = document.createElement('button');
-      button.id = 'main-unread-shortcut-button';
-      button.style.borderRadius = '20px';
-      button.style.borderWidth = '0';
-      button.style.outline = '1px solid lightgrey';
-      button.style.background = 'white';
-      button.style.boxShadow = '0px 2px 6px -4px darkslategrey';
-      button.style.height = '36px';
-      button.style.cursor = 'pointer';
-      button.style.display = 'flex';
-      button.style.alignItems = 'center';
-      button.style.justifyContent = 'center';
-      button.style.padding = '0 8px';
-      button.style.alignSelf = 'center';
-
-      // Create span inside button
-      span = document.createElement('span');
-      span.id = 'main-unread-shortcut-span';
-      span.textContent = 'Main unread emails';
-      button.appendChild(span);
-      
-      // Add hover effect to button
-      button.addEventListener('mouseenter', () => {
-        button.style.backgroundColor = 'lightgrey';
-      });
-      button.addEventListener('mouseleave', () => {
-        button.style.backgroundColor = 'white';
-      });
-      
-      // Trigger search when button is clicked
-      button.addEventListener('click', () => {
-          button.style.visibility = 'hidden';
-          searchInput.value = mainUnreadQuery;
-          searchInput.focus();
-          searchInput.dispatchEvent(new KeyboardEvent('keydown', { key: 'Enter', code: 'Enter', keyCode: 13, which: 13 }));
-      });
-      
-      searchForm.parentElement.appendChild(button);
+    if (!chips) {
+      chips = document.createElement("div");
+      chips.className = "gd-chips";
+      row.append(chips);
     }
+    row.classList.add("gd-search-row");
 
-    function updateButtonVisibility() {
-      button.style.visibility = searchInput.value.trim() !== mainUnreadQuery ? 'visible' : 'hidden';
-    }
-    
-    // Update button visibility and add input listener
-    updateButtonVisibility();
-    
-    // Remove existing input listener to avoid duplicates
-    searchInput.removeEventListener('input', updateButtonVisibility);
-    // Add change listener to search input to show button again
-    searchInput.addEventListener('input', updateButtonVisibility);
+    const active = currentQuery();
+    const signature = JSON.stringify([searches, active]);
+    if (chips.dataset.signature === signature) return;
+    chips.dataset.signature = signature;
+    chips.replaceChildren(
+      ...searches.map((search) => {
+        const chip = document.createElement("button");
+        chip.type = "button";
+        chip.className = "gd-chip";
+        chip.textContent = search.name || (search.nameKey && t(search.nameKey)) || search.query;
+        chip.title = search.query;
+        chip.setAttribute("aria-pressed", String(active === search.query.trim()));
+        chip.addEventListener("click", () => {
+          location.hash = searchHash(search.query);
+        });
+        return chip;
+      })
+    );
   }
 
-  function updateView(hidePreview, hideImportant) {
-    hideMessagePreviews = hidePreview ?? hideMessagePreviews;
-    hideImportantIcons = hideImportant ?? hideImportantIcons;
-    applySettings();
-  }
+  // --- Keeping up with Gmail ---
 
-  function applySettings() {
-    toggleElements(messagePreviewsSelector, hideMessagePreviews);
-    toggleElements(importantIconsSelector, hideImportantIcons);
-  }
-
-  function toggleElements(selector, shouldHide) {
-    document.querySelectorAll(selector).forEach(el => {
-      el.style.display = shouldHide ? 'none' : '';
+  // Gmail redraws parts of the page all the time. The checks below are cheap
+  // and run at most once per frame.
+  let scheduled = false;
+  function schedule() {
+    if (scheduled) return;
+    scheduled = true;
+    requestAnimationFrame(() => {
+      scheduled = false;
+      renderChips();
+      markTabBadges();
+      cleanTitle();
     });
   }
 
-  // Initial state load
-  chrome.storage.sync.get({ hidePreview: true, hideImportant: true }, ({ hidePreview, hideImportant }) => {
-    updateView(hidePreview, hideImportant);
-    setupSearchShortcut();
-  });
-
-  // Re-apply whenever Gmail injects new nodes
-  const observer = new MutationObserver(() => {
-    applySettings();
-    setupSearchShortcut();
-  });
-  observer.observe(document.body, { childList: true, subtree: true });
-
-  // Listen for changes from the popup
-  chrome.storage.onChanged.addListener((changes, area) => {
-    if (area === 'sync') {
-      updateView(changes.hidePreview?.newValue, changes.hideImportant?.newValue)
+  async function refresh() {
+    account = accountFromTitle(document.title) ?? account;
+    settings = await loadFor(account);
+    applyClasses();
+    if (!isOn("categoryBadges")) {
+      for (const el of document.querySelectorAll(".gd-tab-badge")) el.classList.remove("gd-tab-badge");
     }
-  });
+    schedule();
+  }
+
+  function start() {
+    new MutationObserver(schedule).observe(document.body, { childList: true, subtree: true });
+    // The title holds the account email, and Gmail rewrites it with each new count.
+    const title = document.querySelector("title");
+    if (title) {
+      new MutationObserver(() => {
+        const next = accountFromTitle(document.title);
+        if (next && next !== account) refresh();
+        else schedule();
+      }).observe(title, { childList: true, characterData: true, subtree: true });
+    }
+    addEventListener("hashchange", schedule);
+    refresh();
+  }
+
+  chrome.storage.onChanged.addListener((_changes, area) => area === "sync" && refresh());
+
+  if (document.body) start();
+  else addEventListener("DOMContentLoaded", start, { once: true });
 })();

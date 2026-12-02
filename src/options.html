@@ -1,0 +1,52 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <main>
+      <h1 data-i18n="optionsTitle"></h1>
+      <p class="intro" data-i18n="optionsIntro"></p>
+
+      <label class="account" id="account-picker" hidden>
+        <span data-i18n="optionsAccount"></span>
+        <select id="account"></select>
+      </label>
+
+      <ol id="searches"></ol>
+
+      <div class="actions">
+        <button type="button" id="add" class="secondary" data-i18n="optionsAdd"></button>
+        <button type="button" id="reset" class="link" data-i18n="optionsReset"></button>
+      </div>
+      <p class="status" id="status" role="status" aria-live="polite"></p>
+
+      <details>
+        <summary data-i18n="optionsExamples"></summary>
+        <ul class="examples">
+          <li><code>is:unread category:primary</code></li>
+          <li><code>is:starred</code></li>
+          <li><code>from:boss@example.com is:unread</code></li>
+          <li><code>has:attachment newer_than:7d</code></li>
+          <li><code>in:sent older_than:3d -in:chats</code></li>
+        </ul>
+      </details>
+    </main>
+
+    <template id="row">
+      <li class="search">
+        <input type="text" class="name" maxlength="40" />
+        <input type="text" class="query" maxlength="300" spellcheck="false" />
+        <div class="row-actions">
+          <button type="button" class="icon up">↑</button>
+          <button type="button" class="icon down">↓</button>
+          <button type="button" class="icon remove">×</button>
+        </div>
+      </li>
+    </template>
+
+    <script src="settings.js"></script>
+    <script src="options.js"></script>
+  </body>
+</html>

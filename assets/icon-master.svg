@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
+    <clipPath id="tile"><rect x="2" y="2" width="124" height="124" rx="26"/></clipPath>
+  </defs>
+
+  <!-- Light tile with a soft colored glow behind the envelope -->
+  <g clip-path="url(#tile)">
+    <rect width="128" height="128" fill="#f7f3ee"/>
+    <g filter="url(#glow)" opacity="0.55">
+      <circle cx="30" cy="34" r="24" fill="#ea4335"/>
+      <circle cx="98" cy="32" r="22" fill="#fbbc04"/>
+      <circle cx="26" cy="92" r="22" fill="#4285f4"/>
+      <circle cx="102" cy="94" r="22" fill="#34a853"/>
+    </g>
+  </g>
+
+  <!-- Envelope "M" -->
+  <path d="M14 46v46a6 6 0 0 0 6 6h16V46Z" fill="#4285f4"/>
+  <path d="M92 46v52h16a6 6 0 0 0 6-6V46Z" fill="#34a853"/>
+  <path d="M36 40 64 61 92 40v20L64 81 36 60Z" fill="#ea4335"/>
+  <path d="M14 42.5a11 11 0 0 1 17.6-8.8L36 37v23L14 43.5Z" fill="#c5221f"/>
+  <path d="M114 42.5a11 11 0 0 0-17.6-8.8L92 37v23l22-16.5Z" fill="#fbbc04"/>
+
+  <!-- Broom, sweeping down to the left -->
+  <g transform="translate(66 82) rotate(42)" stroke="#1f2937" stroke-linejoin="round">
+    <rect x="-3.5" y="-52" width="7" height="44" rx="3.5" fill="#8b5a2b" stroke-width="3"/>
+    <path d="M-11-10h22l7 28c-9 5-27 5-36 0Z" fill="#f2b84b" stroke-width="3.5"/>
+    <path d="M-11-10h22v6h-22Z" fill="#1f2937" stroke-width="1"/>
+    <path d="M-5 0-7 16M0 0v17M5 0l2 16" fill="none" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Sparkles where the broom sweeps -->
+  <g fill="#fff" stroke="#1f2937" stroke-width="2.2" stroke-linejoin="round">
+    <path d="M0-10C1-3 3-1 10 0 3 1 1 3 0 10-1 3-3 1-10 0-3-1-1-3 0-10Z" transform="translate(30 104) scale(0.9)"/>
+    <path d="M0-10C1-3 3-1 10 0 3 1 1 3 0 10-1 3-3 1-10 0-3-1-1-3 0-10Z" transform="translate(16 82) scale(0.55)"/>
+    <path d="M0-10C1-3 3-1 10 0 3 1 1 3 0 10-1 3-3 1-10 0-3-1-1-3 0-10Z" transform="translate(50 116) scale(0.5)"/>
+  </g>
+</svg>

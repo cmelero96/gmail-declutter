@@ -1,0 +1,116 @@
+{
+  "extName": {
+    "message": "Gmail declutter"
+  },
+  "extDescription": {
+    "message": "Blendet Ballast in Gmail aus: Vorschauen, Badges, Zähler und mehr. Fügen Sie eigene Ein-Klick-Suchen hinzu."
+  },
+  "commandToggle": {
+    "message": "Aufgeräumte Ansicht ein- oder ausschalten"
+  },
+  "popupEnabled": {
+    "message": "Gmail aufräumen"
+  },
+  "popupFocus": {
+    "message": "Fokusmodus"
+  },
+  "popupFocusHint": {
+    "message": "Blendet alles unten auf einmal aus"
+  },
+  "popupPreviews": {
+    "message": "Nachrichtenvorschau"
+  },
+  "previewsHide": {
+    "message": "Ausblenden"
+  },
+  "previewsHover": {
+    "message": "Beim Überfahren"
+  },
+  "previewsShow": {
+    "message": "Anzeigen"
+  },
+  "popupHide": {
+    "message": "Ausblenden"
+  },
+  "optImportant": {
+    "message": "„Wichtig“-Markierungen"
+  },
+  "optCategoryBadges": {
+    "message": "„Neu“-Badges auf den Tabs"
+  },
+  "optLabelChips": {
+    "message": "Labels in der Liste"
+  },
+  "optAttachments": {
+    "message": "Anhänge und Büroklammern"
+  },
+  "optUnreadBold": {
+    "message": "Fettdruck ungelesener Mails"
+  },
+  "optUnreadCounts": {
+    "message": "Ungelesen-Zähler (Menü und Titel)"
+  },
+  "optGemini": {
+    "message": "Gemini-Schaltfläche"
+  },
+  "optSidePanel": {
+    "message": "Seitenleiste rechts"
+  },
+  "popupSeparate": {
+    "message": "Eigene Einstellungen für $ACCOUNT$",
+    "placeholders": {
+      "account": {
+        "content": "$1",
+        "example": "name@example.com"
+      }
+    }
+  },
+  "popupEditSearches": {
+    "message": "Schnellsuchen bearbeiten"
+  },
+  "popupShortcut": {
+    "message": "Kurzbefehl: {key}"
+  },
+  "searchMainUnread": {
+    "message": "Ungelesen (Allgemein)"
+  },
+  "optionsTitle": {
+    "message": "Schnellsuchen"
+  },
+  "optionsIntro": {
+    "message": "Schnellsuchen sind Schaltflächen neben der Gmail-Suchleiste. Jede startet eine Suche mit einem Klick."
+  },
+  "optionsAccount": {
+    "message": "Einstellungen für:"
+  },
+  "optionsAllAccounts": {
+    "message": "Alle Konten"
+  },
+  "optionsAdd": {
+    "message": "Schnellsuche hinzufügen"
+  },
+  "optionsReset": {
+    "message": "Standard wiederherstellen"
+  },
+  "optionsSaved": {
+    "message": "Gespeichert"
+  },
+  "optionsExamples": {
+    "message": "Suchbeispiele"
+  },
+  "optionsName": {
+    "message": "Name"
+  },
+  "optionsQuery": {
+    "message": "Gmail-Suche"
+  },
+  "optionsUp": {
+    "message": "Nach oben"
+  },
+  "optionsDown": {
+    "message": "Nach unten"
+  },
+  "optionsRemove": {
+    "message": "Entfernen"
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "extName": {
+    "message": "Gmail declutter"
+  },
+  "extDescription": {
+    "message": "Skjuler overflødigt i Gmail: forhåndsvisninger, mærker, tællere med mere. Tilføj dine egne søgninger med ét klik."
+  },
+  "commandToggle": {
+    "message": "Slå den ryddede visning til eller fra"
+  },
+  "popupEnabled": {
+    "message": "Ryd op i Gmail"
+  },
+  "popupFocus": {
+    "message": "Fokustilstand"
+  },
+  "popupFocusHint": {
+    "message": "Skjuler alt nedenfor på én gang"
+  },
+  "popupPreviews": {
+    "message": "Forhåndsvisninger af beskeder"
+  },
+  "previewsHide": {
+    "message": "Skjul"
+  },
+  "previewsHover": {
+    "message": "Ved markering"
+  },
+  "previewsShow": {
+    "message": "Vis"
+  },
+  "popupHide": {
+    "message": "Skjul"
+  },
+  "optImportant": {
+    "message": "Markeringer for “vigtig”"
+  },
+  "optCategoryBadges": {
+    "message": "Mærker “nye” på fanerne"
+  },
+  "optLabelChips": {
+    "message": "Etiketter på listen"
+  },
+  "optAttachments": {
+    "message": "Vedhæftninger og clips"
+  },
+  "optUnreadBold": {
+    "message": "Fed skrift for ulæste"
+  },
+  "optUnreadCounts": {
+    "message": "Tællere for ulæste (menu og titel)"
+  },
+  "optGemini": {
+    "message": "Gemini-knappen"
+  },
+  "optSidePanel": {
+    "message": "Højre sidepanel"
+  },
+  "popupSeparate": {
+    "message": "Egne indstillinger for $ACCOUNT$",
+    "placeholders": {
+      "account": {
+        "content": "$1",
+        "example": "name@example.com"
+      }
+    }
+  },
+  "popupEditSearches": {
+    "message": "Rediger hurtigsøgninger"
+  },
+  "popupShortcut": {
+    "message": "Genvej: {key}"
+  },
+  "searchMainUnread": {
+    "message": "Ulæste (primære)"
+  },
+  "optionsTitle": {
+    "message": "Hurtigsøgninger"
+  },
+  "optionsIntro": {
+    "message": "Hurtigsøgninger er knapper ved siden af Gmails søgefelt. Hver af dem søger med ét klik."
+  },
+  "optionsAccount": {
+    "message": "Indstillinger for:"
+  },
+  "optionsAllAccounts": {
+    "message": "Alle konti"
+  },
+  "optionsAdd": {
+    "message": "Tilføj en hurtigsøgning"
+  },
+  "optionsReset": {
+    "message": "Gendan standard"
+  },
+  "optionsSaved": {
+    "message": "Gemt"
+  },
+  "optionsExamples": {
+    "message": "Søgeeksempler"
+  },
+  "optionsName": {
+    "message": "Navn"
+  },
+  "optionsQuery": {
+    "message": "Gmail-søgning"
+  },
+  "optionsUp": {
+    "message": "Flyt op"
+  },
+  "optionsDown": {
+    "message": "Flyt ned"
+  },
+  "optionsRemove": {
+    "message": "Fjern"
+  }
+}

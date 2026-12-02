@@ -1,0 +1,116 @@
+{
+  "extName": {
+    "message": "Gmail declutter"
+  },
+  "extDescription": {
+    "message": "Ẩn những thứ rườm rà trong Gmail: bản xem trước, huy hiệu, bộ đếm và hơn thế. Thêm các tìm kiếm một chạm của riêng bạn."
+  },
+  "commandToggle": {
+    "message": "Bật hoặc tắt chế độ xem gọn gàng"
+  },
+  "popupEnabled": {
+    "message": "Dọn gọn Gmail"
+  },
+  "popupFocus": {
+    "message": "Chế độ tập trung"
+  },
+  "popupFocusHint": {
+    "message": "Ẩn tất cả mục bên dưới cùng lúc"
+  },
+  "popupPreviews": {
+    "message": "Bản xem trước thư"
+  },
+  "previewsHide": {
+    "message": "Ẩn"
+  },
+  "previewsHover": {
+    "message": "Khi di chuột"
+  },
+  "previewsShow": {
+    "message": "Hiện"
+  },
+  "popupHide": {
+    "message": "Ẩn"
+  },
+  "optImportant": {
+    "message": "Dấu “quan trọng”"
+  },
+  "optCategoryBadges": {
+    "message": "Huy hiệu “mới” trên các thẻ"
+  },
+  "optLabelChips": {
+    "message": "Nhãn trong danh sách"
+  },
+  "optAttachments": {
+    "message": "Tệp đính kèm và biểu tượng kẹp giấy"
+  },
+  "optUnreadBold": {
+    "message": "Chữ đậm của thư chưa đọc"
+  },
+  "optUnreadCounts": {
+    "message": "Bộ đếm chưa đọc (trình đơn và tiêu đề)"
+  },
+  "optGemini": {
+    "message": "Nút Gemini"
+  },
+  "optSidePanel": {
+    "message": "Bảng bên phải"
+  },
+  "popupSeparate": {
+    "message": "Cài đặt riêng cho $ACCOUNT$",
+    "placeholders": {
+      "account": {
+        "content": "$1",
+        "example": "name@example.com"
+      }
+    }
+  },
+  "popupEditSearches": {
+    "message": "Chỉnh sửa tìm kiếm nhanh"
+  },
+  "popupShortcut": {
+    "message": "Phím tắt: {key}"
+  },
+  "searchMainUnread": {
+    "message": "Chưa đọc (chính)"
+  },
+  "optionsTitle": {
+    "message": "Tìm kiếm nhanh"
+  },
+  "optionsIntro": {
+    "message": "Tìm kiếm nhanh là các nút bên cạnh thanh tìm kiếm của Gmail. Mỗi nút tìm kiếm chỉ với một lần nhấp."
+  },
+  "optionsAccount": {
+    "message": "Cài đặt cho:"
+  },
+  "optionsAllAccounts": {
+    "message": "Tất cả tài khoản"
+  },
+  "optionsAdd": {
+    "message": "Thêm tìm kiếm nhanh"
+  },
+  "optionsReset": {
+    "message": "Khôi phục mặc định"
+  },
+  "optionsSaved": {
+    "message": "Đã lưu"
+  },
+  "optionsExamples": {
+    "message": "Ví dụ tìm kiếm"
+  },
+  "optionsName": {
+    "message": "Tên"
+  },
+  "optionsQuery": {
+    "message": "Tìm kiếm Gmail"
+  },
+  "optionsUp": {
+    "message": "Di chuyển lên"
+  },
+  "optionsDown": {
+    "message": "Di chuyển xuống"
+  },
+  "optionsRemove": {
+    "message": "Xóa"
+  }
+}

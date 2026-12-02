@@ -1,0 +1,116 @@
+{
+  "extName": {
+    "message": "Gmail declutter"
+  },
+  "extDescription": {
+    "message": "Gmail-এর বিশৃঙ্খলা লুকায়: প্রিভিউ, ব্যাজ, কাউন্টার এবং আরও অনেক কিছু। নিজের এক-ক্লিক সার্চ যোগ করুন।"
+  },
+  "commandToggle": {
+    "message": "পরিষ্কার ভিউ চালু বা বন্ধ করুন"
+  },
+  "popupEnabled": {
+    "message": "Gmail পরিষ্কার করুন"
+  },
+  "popupFocus": {
+    "message": "ফোকাস মোড"
+  },
+  "popupFocusHint": {
+    "message": "নিচের সবকিছু একসাথে লুকায়"
+  },
+  "popupPreviews": {
+    "message": "মেসেজ প্রিভিউ"
+  },
+  "previewsHide": {
+    "message": "লুকান"
+  },
+  "previewsHover": {
+    "message": "হোভার করলে"
+  },
+  "previewsShow": {
+    "message": "দেখান"
+  },
+  "popupHide": {
+    "message": "লুকান"
+  },
+  "optImportant": {
+    "message": "“গুরুত্বপূর্ণ” চিহ্ন"
+  },
+  "optCategoryBadges": {
+    "message": "ট্যাবে “নতুন” ব্যাজ"
+  },
+  "optLabelChips": {
+    "message": "তালিকায় লেবেল"
+  },
+  "optAttachments": {
+    "message": "সংযুক্তি ও পেপারক্লিপ"
+  },
+  "optUnreadBold": {
+    "message": "অপঠিতের বোল্ড টেক্সট"
+  },
+  "optUnreadCounts": {
+    "message": "অপঠিত কাউন্টার (মেনু ও শিরোনাম)"
+  },
+  "optGemini": {
+    "message": "Gemini বোতাম"
+  },
+  "optSidePanel": {
+    "message": "ডান পাশের প্যানেল"
+  },
+  "popupSeparate": {
+    "message": "$ACCOUNT$-এর জন্য আলাদা সেটিংস",
+    "placeholders": {
+      "account": {
+        "content": "$1",
+        "example": "name@example.com"
+      }
+    }
+  },
+  "popupEditSearches": {
+    "message": "দ্রুত সার্চ সম্পাদনা করুন"
+  },
+  "popupShortcut": {
+    "message": "শর্টকাট: {key}"
+  },
+  "searchMainUnread": {
+    "message": "অপঠিত (প্রধান)"
+  },
+  "optionsTitle": {
+    "message": "দ্রুত সার্চ"
+  },
+  "optionsIntro": {
+    "message": "দ্রুত সার্চ হলো Gmail সার্চ বারের পাশের বোতাম। প্রতিটি এক ক্লিকে সার্চ করে।"
+  },
+  "optionsAccount": {
+    "message": "সেটিংস যার জন্য:"
+  },
+  "optionsAllAccounts": {
+    "message": "সব অ্যাকাউন্ট"
+  },
+  "optionsAdd": {
+    "message": "দ্রুত সার্চ যোগ করুন"
+  },
+  "optionsReset": {
+    "message": "ডিফল্ট ফিরিয়ে আনুন"
+  },
+  "optionsSaved": {
+    "message": "সংরক্ষিত"
+  },
+  "optionsExamples": {
+    "message": "সার্চের উদাহরণ"
+  },
+  "optionsName": {
+    "message": "নাম"
+  },
+  "optionsQuery": {
+    "message": "Gmail সার্চ"
+  },
+  "optionsUp": {
+    "message": "উপরে সরান"
+  },
+  "optionsDown": {
+    "message": "নিচে সরান"
+  },
+  "optionsRemove": {
+    "message": "সরান"
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "extName": {
+    "message": "Gmail declutter"
+  },
+  "extDescription": {
+    "message": "Gmail の不要な表示を隠します。プレビュー、バッジ、カウンターなど。ワンクリック検索も追加できます。"
+  },
+  "commandToggle": {
+    "message": "すっきり表示のオン/オフ"
+  },
+  "popupEnabled": {
+    "message": "Gmail をすっきり"
+  },
+  "popupFocus": {
+    "message": "集中モード"
+  },
+  "popupFocusHint": {
+    "message": "下の項目をすべて一度に隠します"
+  },
+  "popupPreviews": {
+    "message": "メッセージのプレビュー"
+  },
+  "previewsHide": {
+    "message": "隠す"
+  },
+  "previewsHover": {
+    "message": "ポインタを合わせたとき"
+  },
+  "previewsShow": {
+    "message": "表示"
+  },
+  "popupHide": {
+    "message": "隠す"
+  },
+  "optImportant": {
+    "message": "「重要」マーク"
+  },
+  "optCategoryBadges": {
+    "message": "タブの「新着」バッジ"
+  },
+  "optLabelChips": {
+    "message": "リストのラベル"
+  },
+  "optAttachments": {
+    "message": "添付ファイルとクリップアイコン"
+  },
+  "optUnreadBold": {
+    "message": "未読メールの太字"
+  },
+  "optUnreadCounts": {
+    "message": "未読カウンター（メニューとタイトル）"
+  },
+  "optGemini": {
+    "message": "Gemini ボタン"
+  },
+  "optSidePanel": {
+    "message": "右側のサイドパネル"
+  },
+  "popupSeparate": {
+    "message": "$ACCOUNT$ 専用の設定",
+    "placeholders": {
+      "account": {
+        "content": "$1",
+        "example": "name@example.com"
+      }
+    }
+  },
+  "popupEditSearches": {
+    "message": "クイック検索を編集"
+  },
+  "popupShortcut": {
+    "message": "ショートカット: {key}"
+  },
+  "searchMainUnread": {
+    "message": "メインの未読"
+  },
+  "optionsTitle": {
+    "message": "クイック検索"
+  },
+  "optionsIntro": {
+    "message": "クイック検索は Gmail の検索バーの横にあるボタンです。ワンクリックで検索できます。"
+  },
+  "optionsAccount": {
+    "message": "設定の対象:"
+  },
+  "optionsAllAccounts": {
+    "message": "すべてのアカウント"
+  },
+  "optionsAdd": {
+    "message": "クイック検索を追加"
+  },
+  "optionsReset": {
+    "message": "デフォルトに戻す"
+  },
+  "optionsSaved": {
+    "message": "保存しました"
+  },
+  "optionsExamples": {
+    "message": "検索の例"
+  },
+  "optionsName": {
+    "message": "名前"
+  },
+  "optionsQuery": {
+    "message": "Gmail の検索"
+  },
+  "optionsUp": {
+    "message": "上へ移動"
+  },
+  "optionsDown": {
+    "message": "下へ移動"
+  },
+  "optionsRemove": {
+    "message": "削除"
+  }
+}

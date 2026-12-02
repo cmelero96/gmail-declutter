@@ -1,0 +1,116 @@
+{
+  "extName": {
+    "message": "Gmail declutter"
+  },
+  "extDescription": {
+    "message": "Ascunde ce e în plus în Gmail: previzualizări, insigne, contoare și altele. Adaugă propriile căutări dintr-un clic."
+  },
+  "commandToggle": {
+    "message": "Activează sau dezactivează vizualizarea curată"
+  },
+  "popupEnabled": {
+    "message": "Curăță Gmail"
+  },
+  "popupFocus": {
+    "message": "Mod concentrare"
+  },
+  "popupFocusHint": {
+    "message": "Ascunde tot ce e mai jos dintr-odată"
+  },
+  "popupPreviews": {
+    "message": "Previzualizările mesajelor"
+  },
+  "previewsHide": {
+    "message": "Ascunde"
+  },
+  "previewsHover": {
+    "message": "La trecerea mouse-ului"
+  },
+  "previewsShow": {
+    "message": "Afișează"
+  },
+  "popupHide": {
+    "message": "Ascunde"
+  },
+  "optImportant": {
+    "message": "Marcaje „important”"
+  },
+  "optCategoryBadges": {
+    "message": "Insigne „noi” pe file"
+  },
+  "optLabelChips": {
+    "message": "Etichete în listă"
+  },
+  "optAttachments": {
+    "message": "Atașamente și agrafe"
+  },
+  "optUnreadBold": {
+    "message": "Textul îngroșat al necititelor"
+  },
+  "optUnreadCounts": {
+    "message": "Contoare de necitite (meniu și titlu)"
+  },
+  "optGemini": {
+    "message": "Butonul Gemini"
+  },
+  "optSidePanel": {
+    "message": "Panoul lateral drept"
+  },
+  "popupSeparate": {
+    "message": "Setări separate pentru $ACCOUNT$",
+    "placeholders": {
+      "account": {
+        "content": "$1",
+        "example": "name@example.com"
+      }
+    }
+  },
+  "popupEditSearches": {
+    "message": "Editează căutările rapide"
+  },
+  "popupShortcut": {
+    "message": "Comandă rapidă: {key}"
+  },
+  "searchMainUnread": {
+    "message": "Necitite (principale)"
+  },
+  "optionsTitle": {
+    "message": "Căutări rapide"
+  },
+  "optionsIntro": {
+    "message": "Căutările rapide sunt butoane lângă bara de căutare Gmail. Fiecare pornește o căutare dintr-un clic."
+  },
+  "optionsAccount": {
+    "message": "Setări pentru:"
+  },
+  "optionsAllAccounts": {
+    "message": "Toate conturile"
+  },
+  "optionsAdd": {
+    "message": "Adaugă o căutare rapidă"
+  },
+  "optionsReset": {
+    "message": "Restabilește valoarea implicită"
+  },
+  "optionsSaved": {
+    "message": "Salvat"
+  },
+  "optionsExamples": {
+    "message": "Exemple de căutare"
+  },
+  "optionsName": {
+    "message": "Nume"
+  },
+  "optionsQuery": {
+    "message": "Căutare Gmail"
+  },
+  "optionsUp": {
+    "message": "Mută în sus"
+  },
+  "optionsDown": {
+    "message": "Mută în jos"
+  },
+  "optionsRemove": {
+    "message": "Elimină"
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "extName": {
+    "message": "Gmail declutter"
+  },
+  "extDescription": {
+    "message": "Скрывает лишнее в Gmail: превью, значки, счётчики и многое другое. Добавьте свои поиски в один клик."
+  },
+  "commandToggle": {
+    "message": "Включить или выключить чистый вид"
+  },
+  "popupEnabled": {
+    "message": "Очистить Gmail"
+  },
+  "popupFocus": {
+    "message": "Режим фокуса"
+  },
+  "popupFocusHint": {
+    "message": "Скрывает всё, что ниже, сразу"
+  },
+  "popupPreviews": {
+    "message": "Превью писем"
+  },
+  "previewsHide": {
+    "message": "Скрыть"
+  },
+  "previewsHover": {
+    "message": "При наведении"
+  },
+  "previewsShow": {
+    "message": "Показать"
+  },
+  "popupHide": {
+    "message": "Скрыть"
+  },
+  "optImportant": {
+    "message": "Метки «Важное»"
+  },
+  "optCategoryBadges": {
+    "message": "Значки «новые» на вкладках"
+  },
+  "optLabelChips": {
+    "message": "Ярлыки в списке"
+  },
+  "optAttachments": {
+    "message": "Вложения и скрепки"
+  },
+  "optUnreadBold": {
+    "message": "Жирный шрифт непрочитанных"
+  },
+  "optUnreadCounts": {
+    "message": "Счётчики непрочитанных (меню и заголовок)"
+  },
+  "optGemini": {
+    "message": "Кнопка Gemini"
+  },
+  "optSidePanel": {
+    "message": "Правая боковая панель"
+  },
+  "popupSeparate": {
+    "message": "Отдельные настройки для $ACCOUNT$",
+    "placeholders": {
+      "account": {
+        "content": "$1",
+        "example": "name@example.com"
+      }
+    }
+  },
+  "popupEditSearches": {
+    "message": "Изменить быстрые поиски"
+  },
+  "popupShortcut": {
+    "message": "Сочетание клавиш: {key}"
+  },
+  "searchMainUnread": {
+    "message": "Непрочитанные (основные)"
+  },
+  "optionsTitle": {
+    "message": "Быстрые поиски"
+  },
+  "optionsIntro": {
+    "message": "Быстрые поиски — это кнопки рядом со строкой поиска Gmail. Каждая запускает поиск в один клик."
+  },
+  "optionsAccount": {
+    "message": "Настройки для:"
+  },
+  "optionsAllAccounts": {
+    "message": "Все аккаунты"
+  },
+  "optionsAdd": {
+    "message": "Добавить быстрый поиск"
+  },
+  "optionsReset": {
+    "message": "Восстановить по умолчанию"
+  },
+  "optionsSaved": {
+    "message": "Сохранено"
+  },
+  "optionsExamples": {
+    "message": "Примеры поиска"
+  },
+  "optionsName": {
+    "message": "Название"
+  },
+  "optionsQuery": {
+    "message": "Поиск в Gmail"
+  },
+  "optionsUp": {
+    "message": "Вверх"
+  },
+  "optionsDown": {
+    "message": "Вниз"
+  },
+  "optionsRemove": {
+    "message": "Удалить"
+  }
+}

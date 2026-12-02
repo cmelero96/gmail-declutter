@@ -1,0 +1,116 @@
+{
+  "extName": {
+    "message": "Gmail declutter"
+  },
+  "extDescription": {
+    "message": "Skryje zbytočnosti v Gmaile: náhľady, odznaky, počítadlá a ďalšie. Pridajte si vlastné vyhľadávania na jedno kliknutie."
+  },
+  "commandToggle": {
+    "message": "Zapnúť alebo vypnúť upratané zobrazenie"
+  },
+  "popupEnabled": {
+    "message": "Upratať Gmail"
+  },
+  "popupFocus": {
+    "message": "Režim sústredenia"
+  },
+  "popupFocusHint": {
+    "message": "Skryje všetko nižšie naraz"
+  },
+  "popupPreviews": {
+    "message": "Náhľady správ"
+  },
+  "previewsHide": {
+    "message": "Skryť"
+  },
+  "previewsHover": {
+    "message": "Pri prechode myšou"
+  },
+  "previewsShow": {
+    "message": "Zobraziť"
+  },
+  "popupHide": {
+    "message": "Skryť"
+  },
+  "optImportant": {
+    "message": "Značky „dôležité“"
+  },
+  "optCategoryBadges": {
+    "message": "Odznaky „nové“ na kartách"
+  },
+  "optLabelChips": {
+    "message": "Štítky v zozname"
+  },
+  "optAttachments": {
+    "message": "Prílohy a spinky"
+  },
+  "optUnreadBold": {
+    "message": "Tučné písmo neprečítaných"
+  },
+  "optUnreadCounts": {
+    "message": "Počítadlá neprečítaných (ponuka a titulok)"
+  },
+  "optGemini": {
+    "message": "Tlačidlo Gemini"
+  },
+  "optSidePanel": {
+    "message": "Pravý bočný panel"
+  },
+  "popupSeparate": {
+    "message": "Samostatné nastavenia pre $ACCOUNT$",
+    "placeholders": {
+      "account": {
+        "content": "$1",
+        "example": "name@example.com"
+      }
+    }
+  },
+  "popupEditSearches": {
+    "message": "Upraviť rýchle vyhľadávania"
+  },
+  "popupShortcut": {
+    "message": "Skratka: {key}"
+  },
+  "searchMainUnread": {
+    "message": "Neprečítané (hlavné)"
+  },
+  "optionsTitle": {
+    "message": "Rýchle vyhľadávania"
+  },
+  "optionsIntro": {
+    "message": "Rýchle vyhľadávania sú tlačidlá vedľa vyhľadávacieho poľa Gmailu. Každé spustí vyhľadávanie jedným kliknutím."
+  },
+  "optionsAccount": {
+    "message": "Nastavenia pre:"
+  },
+  "optionsAllAccounts": {
+    "message": "Všetky účty"
+  },
+  "optionsAdd": {
+    "message": "Pridať rýchle vyhľadávanie"
+  },
+  "optionsReset": {
+    "message": "Obnoviť predvolené"
+  },
+  "optionsSaved": {
+    "message": "Uložené"
+  },
+  "optionsExamples": {
+    "message": "Príklady vyhľadávania"
+  },
+  "optionsName": {
+    "message": "Názov"
+  },
+  "optionsQuery": {
+    "message": "Vyhľadávanie v Gmaile"
+  },
+  "optionsUp": {
+    "message": "Posunúť nahor"
+  },
+  "optionsDown": {
+    "message": "Posunúť nadol"
+  },
+  "optionsRemove": {
+    "message": "Odstrániť"
+  }
+}

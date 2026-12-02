@@ -1,0 +1,116 @@
+{
+  "extName": {
+    "message": "Gmail declutter"
+  },
+  "extDescription": {
+    "message": "Skriva suvišno u Gmailu: preglede, značke, brojače i više. Dodajte vlastita pretraživanja jednim klikom."
+  },
+  "commandToggle": {
+    "message": "Uključi ili isključi uređeni prikaz"
+  },
+  "popupEnabled": {
+    "message": "Uredi Gmail"
+  },
+  "popupFocus": {
+    "message": "Način fokusa"
+  },
+  "popupFocusHint": {
+    "message": "Skriva sve ispod odjednom"
+  },
+  "popupPreviews": {
+    "message": "Pregledi poruka"
+  },
+  "previewsHide": {
+    "message": "Sakrij"
+  },
+  "previewsHover": {
+    "message": "Pri prelasku mišem"
+  },
+  "previewsShow": {
+    "message": "Prikaži"
+  },
+  "popupHide": {
+    "message": "Sakrij"
+  },
+  "optImportant": {
+    "message": "Oznake „Važno“"
+  },
+  "optCategoryBadges": {
+    "message": "Značke „nove“ na karticama"
+  },
+  "optLabelChips": {
+    "message": "Oznake na popisu"
+  },
+  "optAttachments": {
+    "message": "Privici i spajalice"
+  },
+  "optUnreadBold": {
+    "message": "Podebljani tekst nepročitanih"
+  },
+  "optUnreadCounts": {
+    "message": "Brojači nepročitanih (izbornik i naslov)"
+  },
+  "optGemini": {
+    "message": "Gumb Gemini"
+  },
+  "optSidePanel": {
+    "message": "Desna bočna ploča"
+  },
+  "popupSeparate": {
+    "message": "Zasebne postavke za $ACCOUNT$",
+    "placeholders": {
+      "account": {
+        "content": "$1",
+        "example": "name@example.com"
+      }
+    }
+  },
+  "popupEditSearches": {
+    "message": "Uredi brza pretraživanja"
+  },
+  "popupShortcut": {
+    "message": "Prečac: {key}"
+  },
+  "searchMainUnread": {
+    "message": "Nepročitane (primarne)"
+  },
+  "optionsTitle": {
+    "message": "Brza pretraživanja"
+  },
+  "optionsIntro": {
+    "message": "Brza pretraživanja su gumbi pokraj trake za pretraživanje Gmaila. Svako pokreće pretraživanje jednim klikom."
+  },
+  "optionsAccount": {
+    "message": "Postavke za:"
+  },
+  "optionsAllAccounts": {
+    "message": "Svi računi"
+  },
+  "optionsAdd": {
+    "message": "Dodaj brzo pretraživanje"
+  },
+  "optionsReset": {
+    "message": "Vrati zadano"
+  },
+  "optionsSaved": {
+    "message": "Spremljeno"
+  },
+  "optionsExamples": {
+    "message": "Primjeri pretraživanja"
+  },
+  "optionsName": {
+    "message": "Naziv"
+  },
+  "optionsQuery": {
+    "message": "Pretraživanje Gmaila"
+  },
+  "optionsUp": {
+    "message": "Pomakni gore"
+  },
+  "optionsDown": {
+    "message": "Pomakni dolje"
+  },
+  "optionsRemove": {
+    "message": "Ukloni"
+  }
+}
