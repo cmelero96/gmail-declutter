@@ -60,7 +60,9 @@ html.gd-on.gd-sidePanel .brC-brG {
    Gmail's header, so they follow its light and dark themes. */
 .gd-search-row {
   display: flex !important;
-  align-items: center;
+  /* The search box grows downward when its suggestion card opens. Centered
+     items would push it up by half that growth, above the window edge. */
+  align-items: flex-start;
   column-gap: 8px;
 }
 
@@ -71,6 +73,9 @@ html.gd-on.gd-sidePanel .brC-brG {
 .gd-chips {
   display: flex;
   flex-shrink: 1;
+  /* The height of the closed search bar, so the chips stay centered on it. */
+  height: 48px;
+  align-items: center;
   gap: 6px;
   min-width: 0;
   overflow-x: auto;
